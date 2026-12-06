@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T14:53:01.961026+00:00",
+  "generated_at": "2026-12-06T23:44:53.653058+00:00",
   "categories": [
     "news",
     "papers",
@@ -12,7 +12,7 @@
       "url": "https://github.com/Niko1221/Strata",
       "source": "GitHub Trending",
       "category": "opensource",
-      "published": "2026-12-06T14:53:01+00:00",
+      "published": "2026-12-06T23:44:53+00:00",
       "summary": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "is_policy": false
     },
@@ -21,8 +21,17 @@
       "url": "https://github.com/jundot/omlx",
       "source": "GitHub Trending",
       "category": "opensource",
-      "published": "2026-12-06T14:53:01+00:00",
+      "published": "2026-12-06T23:44:53+00:00",
       "summary": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "is_policy": false
+    },
+    {
+      "title": "jesdga95 / basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "source": "GitHub Trending",
+      "category": "opensource",
+      "published": "2026-12-06T23:44:53+00:00",
+      "summary": "Local inference engine optimized for NVIDIA Blackwell",
       "is_policy": false
     },
     {
@@ -30,7 +39,7 @@
       "url": "https://github.com/Infisical/infisical",
       "source": "GitHub Trending",
       "category": "opensource",
-      "published": "2026-12-06T14:53:01+00:00",
+      "published": "2026-12-06T23:44:53+00:00",
       "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "is_policy": false
     },
@@ -39,7 +48,7 @@
       "url": "https://github.com/RinDig/icm-architect",
       "source": "GitHub Trending",
       "category": "opensource",
-      "published": "2026-12-06T14:53:01+00:00",
+      "published": "2026-12-06T23:44:53+00:00",
       "summary": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "is_policy": false
     },
@@ -48,7 +57,7 @@
       "url": "https://github.com/unslothai/unsloth",
       "source": "GitHub Trending",
       "category": "opensource",
-      "published": "2026-12-06T14:53:01+00:00",
+      "published": "2026-12-06T23:44:53+00:00",
       "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "is_policy": false
     },
@@ -57,8 +66,242 @@
       "url": "https://github.com/BitterSecurity/Decepticon",
       "source": "GitHub Trending",
       "category": "opensource",
-      "published": "2026-12-06T14:53:01+00:00",
+      "published": "2026-12-06T23:44:53+00:00",
       "summary": "Autonomous Hacking Agent for Red Team",
+      "is_policy": false
+    },
+    {
+      "title": "IT早报 1207：特朗普称台积电将在美国生产全球首颗 1.4nm 芯片；红果撤下重生穿越等入口；美股正式启动 23 小时交易模式；微软加快 Edge 后量子密码过渡...",
+      "url": "https://www.ithome.com/1/037/806.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-06T23:27:40+00:00",
+      "summary": "<p>“IT早报”时间，大家好，现在是 2026 年 12 月 7 日星期一，今天的重要科技资讯有：</p><h2>1. 特朗普：台积电将在美国生产全球首颗 1.4 纳米芯片</h2><p>台积电 CEO 魏哲家在亚利桑那园区活动上宣布加码 1000 亿美元对美投资，总额升至 2650 亿美元。美国总统特朗普出席活动，称美国将成为全球首个落地台积电 1.4 纳米芯片生产的国家，对应 Fab 5 工",
+      "is_policy": false
+    },
+    {
+      "title": "“CD 之父”詹姆斯 · 拉塞尔逝世，享年 95 岁",
+      "url": "https://www.ithome.com/1/037/805.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-06T23:27:26+00:00",
+      "summary": "<p>IT之家 12 月 7 日消息，据《纽约时报》报道，詹姆斯 ·T· 拉塞尔（James T. Russell）于当地时间 11 月 25 日在华盛顿州贝尔维尤的家中离世，享年 95 岁。他在 20 世纪 60 年代发明了一种光学数字系统，为 CD、DVD 以及支撑现代世界的众多其他技术的发展奠定了基础。</p><p style=\"text-align: center;\"><img class",
+      "is_policy": false
+    },
+    {
+      "title": "华为计算：中电信发布基于昇腾超节点训练千亿参数 MoE 大模型 Xing4.1-Preview",
+      "url": "https://www.ithome.com/1/037/804.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-06T23:17:48+00:00",
+      "summary": "<p>IT之家 12 月 7 日消息，<a href=\"https://www.ithome.com/1/037/086.htm\" target=\"_blank\">中国电信 12 月 4 日正式发布星辰大模型系列新成员 Xing4.1-Preview</a>，此前该模型已在各大平台开源。华为计算官方宣布，<strong>千亿参数 MoE 大模型 Xing4.1-Preview 基于昇腾超节点训练<",
+      "is_policy": false
+    },
+    {
+      "title": "开源工具 DAISY 1.2 发布，可将 Windows 游戏转换为 macOS 原生应用",
+      "url": "https://www.ithome.com/1/037/803.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-06T23:16:53+00:00",
+      "summary": "<p>IT之家 12 月 7 日消息，过去想要在 Mac 运行 Windows 游戏，一般要借助 Wine 或者苹果的转译层。而 NullMoth Systems 开发的开源免费工具 DAISY（daisy）另辟蹊径：它直接改写 Windows 游戏可执行文件，输出普通 macOS 应用包。</p><p style=\"text-align: center;\"><img class=\"no-alt-",
+      "is_policy": false
+    },
+    {
+      "title": "乐高 PlayStation 积木套装第三方改装套件 BrickStation 亮相，内置开发板可运行索尼 PS1 游戏",
+      "url": "https://www.ithome.com/1/037/802.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-06T23:14:29+00:00",
+      "summary": "<p>IT之家 12 月 7 日消息，制造商 Substance Labs 宣布了一款名为 BrickStation 的改装套件，该套件内置一块小型开发板，可替换乐高 PlayStation 积木套装中的一个侧边收纳托盘，将相应积木套装变成一台能够运行 PS1 游戏的游戏主机。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-",
+      "is_policy": false
+    },
+    {
+      "title": "谷歌 Chrome 将不再支持老旧 Win10 版本，浏览器还会检测设备能否升级 Win11",
+      "url": "https://www.ithome.com/1/037/801.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-06T23:10:58+00:00",
+      "summary": "<p>IT之家 12 月 7 日消息，Windows Latest 看到的更新发行说明显示：谷歌计划停止 Chrome 对版本号低于 1809 的 Windows 10 电脑的支持；绝大多数用户在用的 Windows 10 22H2 暂时仍在支持范围内。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://i",
+      "is_policy": false
+    },
+    {
+      "title": "索尼 SIE 确认《瑞奇与叮当》与《真三国无双：起源》将加入 2026 年 12 月 PS Plus 会免游戏阵容",
+      "url": "https://www.ithome.com/1/037/800.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-06T23:03:42+00:00",
+      "summary": "<p>IT之家 12 月 7 日消息，索尼 SIE 现已确认 2026 年 12 月 PlayStation Plus 会免游戏将包含《瑞奇与叮当（Ratchet &amp; Clank）》和《真三国无双：起源（Dynasty Warriors：Origins）》，其他游戏将于后续公布，</p><p>《瑞奇与叮当》最初于 2002 年推出，是这一知名游戏系列的首部作品。游戏讲述了瑞奇与叮当联手阻止",
+      "is_policy": false
+    },
+    {
+      "title": "万代推出《塞尔达传说》大师之剑闹钟，拔剑才能关掉铃声",
+      "url": "https://www.ithome.com/1/037/799.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-06T23:03:02+00:00",
+      "summary": "<p>IT之家 12 月 7 日消息，万代 Spirits 推出了大师之剑闹钟，属于最新一番赏「塞尔达传说海拉鲁收藏」系列，已于 12 月 5 日在日本开售。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/ef35bd0f-f",
+      "is_policy": false
+    },
+    {
+      "title": "消息称美国国家安全局拟对 AI 密码学研究实施大范围限制，谷歌、OpenAI 及 Anthropic 已暂停相关研究",
+      "url": "https://www.ithome.com/1/037/798.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-06T22:56:58+00:00",
+      "summary": "<p>IT之家 12 月 7 日消息，据路透社当地时间 12 月 6 日报道，两名知情人士透露，由于越来越担心人工智能能够找出支撑数字经济的加密算法漏洞，美国国家安全局（NSA）正考虑对 AI 企业开展的密码学研究推出大范围限制措施。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.",
+      "is_policy": false
+    },
+    {
+      "title": "HMD XR30 三防手机曝光：IP68/69K 认证、骁龙 6s Gen 4 + 8GB RAM",
+      "url": "https://www.ithome.com/1/037/797.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-06T22:56:51+00:00",
+      "summary": "<p>IT之家 12 月 7 日消息，消息源 smashx_60 现已曝光了 HMD XR30 三防手机，该机是 HMD 诺基亚时代的经典三防机型最新延续，将于近期上市。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/",
+      "is_policy": false
+    },
+    {
+      "title": "Verizon 拟 60 亿美元收购光纤运营商 Fidium，举债扩张传统宽带遭外界质疑",
+      "url": "https://www.ithome.com/1/037/796.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-06T22:51:35+00:00",
+      "summary": "<p>IT之家 12 月 7 日消息，据 PhoneArena 报道，美国运营商 Verizon 正在洽谈收购光纤宽带运营商 Fidium，交易金额预计约为 60 亿美元<span class=\"exch-money-value\">（IT之家注：现汇率约合 401.15 亿元人民币）</span>。不过，外媒 PhoneArena 分析认为，Verizon 此举可能选错了发展方向，在 SpaceX",
+      "is_policy": false
+    },
+    {
+      "title": "索尼 PS4/PS5 游戏喜加一：《铲子骑士：口袋地牢》商店配置出错，导致可免费领取",
+      "url": "https://www.ithome.com/1/037/795.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-06T22:42:59+00:00",
+      "summary": "<p>IT之家 12 月 7 日消息，据外媒 comicbook 报道，由于索尼“临时工”配置出错，导致《铲子骑士：口袋地牢（Shovel Knight Pocket Dungeon）》可以在 PS4/PS5 游戏商店通过一款附加游戏包免费领取，<strong>目前已确认可以成功领取的地区包括美国、加拿大、巴西服，欧服及日服的玩家则无法领取</strong>，IT之家附游戏商品页（<a href=",
+      "is_policy": false
+    },
+    {
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source": "TechCrunch AI",
+      "category": "news",
+      "published": "2026-12-06T21:42:49+00:00",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "is_policy": false
+    },
+    {
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "source": "TechCrunch AI",
+      "category": "news",
+      "published": "2026-12-06T21:03:40+00:00",
+      "summary": "This was probably inevitable.",
+      "is_policy": false
+    },
+    {
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "source": "TechCrunch AI",
+      "category": "news",
+      "published": "2026-12-06T20:29:22+00:00",
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "is_policy": false
+    },
+    {
+      "title": "Apple could build an App Store for AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "source": "The Verge AI",
+      "category": "news",
+      "published": "2026-12-06T19:11:59+00:00",
+      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get th",
+      "is_policy": false
+    },
+    {
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "source": "TechCrunch AI",
+      "category": "news",
+      "published": "2026-12-06T16:32:36+00:00",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "is_policy": false
+    },
+    {
+      "title": "YouTube is demonetizing AI music",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "source": "The Verge AI",
+      "category": "news",
+      "published": "2026-12-06T16:21:15+00:00",
+      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from",
+      "is_policy": false
+    },
+    {
+      "title": "今日大雪：雪纷飞，仲冬始",
+      "url": "https://www.ithome.com/1/037/794.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-06T16:02:04+00:00",
+      "summary": "<p>IT之家 12 月 7 日消息，今天是二十四节气中的第 21 个节气大雪，也是冬季的第 3 个节气，标志着仲冬（即农历十一月）时节的正式开始，气温将更低，白昼也将更短。</p><p>①今日迎来“大雪”节气，标志着仲冬时节正式开始。②此时节，<span class=\"accentTextColor\">天气会比“小雪”节气时更冷，下雪的可能性也比“小雪”时更大</span>。③气温越来越低，水面",
+      "is_policy": false
+    },
+    {
+      "title": "古尔曼：苹果公司正内部讨论为人工智能助手打造应用商店",
+      "url": "https://www.ithome.com/1/037/793.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-06T15:44:17+00:00",
+      "summary": "<p>IT之家 12 月 6 日消息，彭博社记者马克 · 古尔曼今日发布新一期《Power On》，爆料称苹果公司正在进行关于为人工智能助手打造应用商店的内部讨论。其中一种设想是，当用户下载某个 iPhone 应用时，相关的智能助手也会自动安装到用户设备上 —— 就像现在的 iMessage 扩展功能一样。</p><p style=\"text-align: center;\"><img class=",
+      "is_policy": false
+    },
+    {
+      "title": "古尔曼：苹果 2027 年初将优先更新平价产品线，iPhone 18、MacBook Air、MacBook Neo 等在列",
+      "url": "https://www.ithome.com/1/037/792.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-06T15:39:20+00:00",
+      "summary": "<p>IT之家 12 月 6 日消息，彭博社记者马克 · 古尔曼今天在最新一期《Power On》通讯中透露，苹果预计将在 2027 年第一季度优先更新平价产品线，为广大消费者带来 iPhone 18、MacBook Air、MacBook Neo 等新品。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"",
+      "is_policy": false
+    },
+    {
+      "title": "古尔曼：苹果用蘑菇纤维开发新材料，计划取代 TechWoven 科技织物",
+      "url": "https://www.ithome.com/1/037/791.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-06T15:28:46+00:00",
+      "summary": "<p>IT之家 12 月 6 日消息，彭博社记者马克 · 古尔曼今日在新一期《Power On》通讯中透露，苹果在推出精织斜纹、科技织物后，仍在持续为 iPhone 配件探索皮革替代材料。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfi",
+      "is_policy": false
+    },
+    {
+      "title": "美股里程碑：纳斯达克和 NYSE Arca 证券交易所正式启动 23 小时交易模式，近乎全天候开放",
+      "url": "https://www.ithome.com/1/037/790.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-06T15:20:27+00:00",
+      "summary": "<p>IT之家 12 月 6 日消息，据外媒 CNBC 报道，美国股市今日迎来重要里程碑，<strong>纳斯达克和 NYSE Arca 证券交易所将正式转向每周 5 天</strong>、<strong>每天 23 小时交易模式</strong>，让美股市场进一步向全球投资者全天候开放。</p><p><strong>长期以来</strong>，<strong>美股交易时间基本都是美东时间 9:3",
+      "is_policy": false
+    },
+    {
+      "title": "Axcel 推出 Daylight 傻瓜胶片相机：无闪光灯、固定快门",
+      "url": "https://www.ithome.com/1/037/789.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-06T15:06:40+00:00",
+      "summary": "<p>IT之家 12 月 6 日消息，Axcel 最近在日本市场推出 Daylight 傻瓜胶片相机。这款产品主打廉价，<strong>售价 3,000 日元<span class=\"exch-money-value\">（IT之家注：现汇率约合 124.7 元人民币）</span></strong>，配备 28mm 镜头。</p><p style=\"text-align: center;\"><im",
+      "is_policy": false
+    },
+    {
+      "title": "美司法部长布兰奇：没有证据显示黄仁勋和英伟达有犯罪行为",
+      "url": "https://www.ithome.com/1/037/788.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-06T14:58:14+00:00",
+      "summary": "<p>IT之家 12 月 6 日消息，据彭博社报道，美国司法部长托德・布兰奇当地时间 12 月 6 日在 ABC 新闻《This Week》节目中表示，司法部没有证据表明英伟达或其 CEO 黄仁勋实施了任何犯罪行为。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.co",
+      "is_policy": false
+    },
+    {
+      "title": "中国选手张云翼夺得 2026 微软 Excel 世界锦标赛冠军，斩获 2 万美元奖金",
+      "url": "https://www.ithome.com/1/037/787.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-06T14:55:47+00:00",
+      "summary": "<p>IT之家 12 月 6 日消息，当地时间 12 月 2 日，2026 微软 Excel 世界锦标赛（MEWC）决赛在美国拉斯维加斯举办，中国选手张云翼（Zhang Yunyi）成功击败澳大利亚选手 Andrew Ngai，成为新一届 Excel 世界冠军，<strong>获得 2 万美元<span class=\"exch-money-value\">（IT之家注：现汇率约合 13.4 万元人民",
       "is_policy": false
     },
     {
@@ -149,186 +392,6 @@
       "category": "news",
       "published": "2026-12-06T13:42:56+00:00",
       "summary": "<p>IT之家 12 月 6 日消息，据德媒 Golem 今天报道，统一专利法院（UPC）近期裁定，安克（Anker）旗下多款无线充电产品侵犯飞利浦专利，安克必须立即停售涉案产品，并从销售渠道撤回相关设备。此次禁令涉及欧洲 8 个国家，涵盖 Qi 1.2、Qi 1.3、Qi2 和 MagSafe 等标准的无线充电器。</p><p>据报道，此次专利纠纷始于 2025 年 6 月，飞利浦当时对安克集团",
-      "is_policy": false
-    },
-    {
-      "title": "美国纽约州 High NA EUV 光刻中心正式启动研发活动",
-      "url": "https://www.ithome.com/1/037/774.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-06T13:39:21+00:00",
-      "summary": "<p>IT之家 12 月 6 日消息，根据奥尔巴尼纳米技术综合体运营方 NY Creates 当地时间 1 日公告，位于美国纽约州境内的 <strong>High NA EUV 光刻中心正式启动研发活动</strong>。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome",
-      "is_policy": false
-    },
-    {
-      "title": "近四成为首次亮相：中国航空工业集团官宣携 370 余项产品参加第十六届中国航展",
-      "url": "https://www.ithome.com/1/037/773.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-06T13:25:18+00:00",
-      "summary": "<p>IT之家 12 月 6 日消息，12 月 7 日，第十六届中国国际航空航天博览会将在广东珠海盛大启幕。中国航空工业集团今日宣布携 370 余项产品参展，<strong>其中近四成为首次亮相</strong>。</p><p>IT之家附官方已公布的部分产品介绍如下：</p><h3>UX2 高速无人直升机：多次刷新国产直升机飞行速度纪录</h3><p style=\"text-align: left",
-      "is_policy": false
-    },
-    {
-      "title": "全球最大浮式海上风电厂之一：英国苏格兰政府批准 3.6GW Ossian 项目",
-      "url": "https://www.ithome.com/1/037/771.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-06T13:22:23+00:00",
-      "summary": "<p>IT之家 12 月 6 日消息，英国苏格兰政府当地时间本月 3 日宣布批准在北海上建设一座<strong>设计总容量达 3.6GW</strong> 的漂浮式海上风力发电厂。这一名为 Ossian 的项目将成为<strong>全球最大的同类设施之一</strong>。</p><p>IT之家了解到，Ossian 浮式海上风电厂在阿伯丁郡海岸东南方向约 84km 处，由 265 台涡轮发电机组和",
-      "is_policy": false
-    },
-    {
-      "title": "绿联推出 Finder Pro 追踪器：自带彩色 E-ink 墨水屏，续航可达 2 年",
-      "url": "https://www.ithome.com/1/037/770.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-06T13:15:18+00:00",
-      "summary": "<p>IT之家 12 月 6 日消息，绿联现已在海外市场推出 Finder Pro 追踪器，新品支持苹果“查找”网络，配备彩色电子墨水屏，<strong>续航可达 2 年</strong>。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadf",
-      "is_policy": false
-    },
-    {
-      "title": "2027 款岚图泰山 12 月 8 日上市：华为乾崑智驾 + 鸿蒙座舱，预售 43.99 万元",
-      "url": "https://www.ithome.com/1/037/769.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-06T13:14:46+00:00",
-      "summary": "<p>IT之家 12 月 6 日消息，岚图汽车 12 月 5 日宣布，2027 款岚图泰山车型将于 12 月 8 日正式上市。该车已经于广州车展开启预售，预售价 43.99 万元。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/",
-      "is_policy": false
-    },
-    {
-      "title": "消息称《生化危机：代号维罗妮卡》重制版发售窗口推迟至 2027 年 8 月-11 月",
-      "url": "https://www.ithome.com/1/037/768.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-06T13:02:46+00:00",
-      "summary": "<p>IT之家 12 月 6 日消息，消息人士 Dusk Golem 今天在 X 平台透露，《生化危机：代号维罗妮卡》重制版预计将在 2027 年 8 月至 11 月期间发售。在收到《生化危机：安魂曲》相关反馈后，卡普空已经多次调整这款游戏的发售档期。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"htt",
-      "is_policy": false
-    },
-    {
-      "title": "《GTA 6》发售后，Alinea Analytics 称 Steam 11 月营收首次同比下降",
-      "url": "https://www.ithome.com/1/037/767.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-06T12:56:28+00:00",
-      "summary": "<p>IT之家 12 月 6 日消息，市场研究机构 Alinea Analytics 发文，受《GTA 6》于 11 月在主机平台独占发售的分流影响，Steam 平台 2026 年 11 月总营收预计同比下滑 2.7% 至约 15.9 亿美元<span class=\"exch-money-value \">（IT之家注：现汇率约合 106.31 亿元人民币）</span>，<strong>创下该机构",
-      "is_policy": false
-    },
-    {
-      "title": "中国航发将携跨代装备亮相，第十六届中国航展明日开幕",
-      "url": "https://www.ithome.com/1/037/765.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-06T12:47:02+00:00",
-      "summary": "<p>IT之家 12 月 6 日消息，12 月 7 日，中国航空发动机集团有限公司（以下简称“中国航发”）将以“中国心 · 驱动未来”为主题，携“天山”发动机、9000kgf 推力级涡扇发动机、“太行”发动机、<span class=\"wx_search_keyword_wrap\">氢能涡扇发动机<em class=\"wx_search_keyword\"></em></span>等跨代装备和明星展",
-      "is_policy": false
-    },
-    {
-      "title": "11000 阶：我国科研人员发布目前精度最高的“地球重力图”",
-      "url": "https://www.ithome.com/1/037/764.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-06T12:18:41+00:00",
-      "summary": "<p>IT之家 12 月 6 日消息，据新华社从中国测绘科学研究院获悉，我国科研人员成功构建 11,000 阶地球重力场模型，在目前同类模型中精度最高，空间分辨率约 1.85 公里，局部精度较此前国际最高水平最多提升约 37%。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com",
-      "is_policy": false
-    },
-    {
-      "title": "搜狐张朝阳：AI 大模型投资回报仍待验证，真人账号仍是核心",
-      "url": "https://www.ithome.com/1/037/763.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-06T11:58:26+00:00",
-      "summary": "<p>IT之家 12 月 6 日消息，2026 搜狐视频关注流国风盛典于 12 月 6 日在北京举办。</p><p>据新浪科技报道，搜狐创始人、董事局主席兼首席执行官张朝阳谈及 AI 大模型时表示，从算法战胜国际象棋、围棋，到 2022 年后大模型能力的突破，AI 已在数学、物理等自然科学研究中展现出重要价值，让科研效率大幅度提升，<strong>但大模型的算力投入、能耗和数据中心建设成本较高，商",
-      "is_policy": false
-    },
-    {
-      "title": "吉利星越 L PLUS 智混 SUV 上市：Flyme Auto2 智能座舱，先享价 14.77 万元起",
-      "url": "https://www.ithome.com/1/037/762.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-06T11:57:07+00:00",
-      "summary": "<p>IT之家 12 月 6 日消息，今日，吉利汽车中国星系列中大型旗舰智混 SUV 星越 L PLUS 全球上市，上市限时先享价 14.77 万元起。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/edd223",
-      "is_policy": false
-    },
-    {
-      "title": "英伟达 Game Ready 621.47 驱动引发用户投诉：黑屏、多款虚幻 5 游戏崩溃",
-      "url": "https://www.ithome.com/1/037/760.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-06T11:47:34+00:00",
-      "summary": "<p>IT之家 12 月 6 日消息，据科技媒体 TechPower Up 今天报道，英伟达近日推出的 Game Ready 621.47 驱动引发用户投诉，部分玩家反馈称，他们的电脑安装驱动后出现黑屏、游戏崩溃等问题。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.",
-      "is_policy": false
-    },
-    {
-      "title": "人民海军新型舰载机首次体系化亮相，第十六届中国航展明日开幕",
-      "url": "https://www.ithome.com/1/037/759.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-06T11:41:19+00:00",
-      "summary": "<p>IT之家 12 月 6 日消息，据中国航空工业集团，12 月 7 日，广东珠海，第十六届中国航展将在万众期待中启幕。这是人民海军首次实现“舰艇平台＋舰载航空”完整体系同台亮相。</p><p>据官方透露，本届航展上，歼 35、歼 15T 舰载战斗机、<span class=\"wx_search_keyword_wrap\">空警 600 预警机<em class=\"wx_search_keywo",
-      "is_policy": false
-    },
-    {
-      "title": "小鹏集团员工规模超过 3.5 万人，创历史新高",
-      "url": "https://www.ithome.com/1/037/758.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-06T11:31:37+00:00",
-      "summary": "<p>IT之家 12 月 6 日消息，今日，小鹏 12 周年司庆家年华在广州小鹏科技园举办，小鹏集团董事长兼 CEO 何小鹏与员工及员工家属共庆小鹏成立十二周年。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/0",
-      "is_policy": false
-    },
-    {
-      "title": "中国最北闪充站：比亚迪漠河闪充站投运，近 -30℃ 极寒环境下 12 分钟电量从 20% 充至 97%",
-      "url": "https://www.ithome.com/1/037/757.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-06T11:25:55+00:00",
-      "summary": "<p>IT之家 12 月 6 日消息，比亚迪今日宣布，近日，比亚迪漠河闪充站 —— <strong>中国最北的闪充站</strong>正式投入运营。同时，比亚迪闪充冬季极寒测试也在漠河站进行，参与测试的车型均实现 12 分钟充饱。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.co",
-      "is_policy": false
-    },
-    {
-      "title": "东风本田 2027 款英仕派上市，现时权益价 12.98 万元起",
-      "url": "https://www.ithome.com/1/037/756.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-06T11:17:53+00:00",
-      "summary": "<p>IT之家 12 月 6 日消息，东风本田今日宣布 2027 款英仕派正式上市，新车提供三款车型选择，拥有个性化外观熏黑套件、8 个高灵敏度泊车雷达、360° 全景影像、13 寸 AI 智能屏，<strong>现时权益价 12.98 万元起</strong>。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" sr",
-      "is_policy": false
-    },
-    {
-      "title": "麦肯锡为员工推出“2026 年度 AI 报告”，为 3.5 万名员工总结 AI 使用情况",
-      "url": "https://www.ithome.com/1/037/753.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-06T10:47:46+00:00",
-      "summary": "<p>IT之家 12 月 6 日消息，据《商业内幕》今天报道，全球管理咨询公司麦肯锡（McKinsey）近日向 3.5 万名员工发送一份个性化报告，总结他们 2026 年的 AI 使用情况。这份报告看起来很像 Spotify 每年都有的年度报告，<strong>涵盖员工过去一年如何使用 AI</strong>、<strong>借助 AI 完成了什么任务</strong>。</p><p>IT之家从原",
-      "is_policy": false
-    },
-    {
-      "title": "国家数据集团：有不法分子假冒国家数据集团名义开发 App、网页等，已向有关部门举报",
-      "url": "https://www.ithome.com/1/037/752.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-06T10:37:27+00:00",
-      "summary": "<p>IT之家 12 月 6 日消息，国家数据集团有限公司今日发布严正声明称，近期，国家数据集团有限公司（以下简称“国家数据集团”）接到多名群众反映，<strong>有不法分子假冒国家数据集团名义开发 App、网页等，谎称向国家数据集团移交数据领域业务，或宣称可通过相关 App、网页签到领取积分，兑换礼品</strong>。</p><p>为维护社会公众合法权益和公司声誉，现声明如下：</p><bl",
-      "is_policy": false
-    },
-    {
-      "title": "联想来酷科技品牌升级暨 AIoT 新品发布定档 12 月 8 日",
-      "url": "https://www.ithome.com/1/037/751.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-06T10:23:24+00:00",
-      "summary": "<p>IT之家 12 月 6 日消息，来酷科技官宣将于 12 月 8 日举办品牌升级暨 AIoT 新品发布会。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/86a4bb17-1350-4c76-81a9-f84",
-      "is_policy": false
-    },
-    {
-      "title": "闫俊杰：MiniMax 发明了稀疏注意力机制 MSA",
-      "url": "https://www.ithome.com/1/037/750.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-06T10:16:56+00:00",
-      "summary": "<p>IT之家 12 月 6 日消息，据《科创板日报》报道，MiniMax 伙伴日今天在沪举行，MiniMax 创始人闫俊杰表示，新发布的 M4 大模型应该是现在国内最好的模型。但公司内部的评分只做到了 50 分，还有提升空间。</p><p>闫俊杰认为，MiniMax 过去一年投入了大量精力，构建 AI 原生基建，包括集群、沙盒系统、存储系统等，以支撑大模型研发和业务应用，在国内有限的算力条件下，",
       "is_policy": false
     },
     {
@@ -566,15 +629,6 @@
       "is_policy": false
     },
     {
-      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-      "source": "The Verge AI",
-      "category": "news",
-      "published": "2026-12-03T20:22:46+00:00",
-      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleg",
-      "is_policy": false
-    },
-    {
       "title": "The most important indicator in AI hasn’t turned red yet",
       "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
       "source": "TechCrunch AI",
@@ -593,15 +647,6 @@
       "is_policy": false
     },
     {
-      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-      "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-      "source": "The Verge AI",
-      "category": "news",
-      "published": "2026-12-03T18:00:00+00:00",
-      "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and ",
-      "is_policy": false
-    },
-    {
       "title": "‘The board did not ask me to leave,’ Jensen Huang says",
       "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
       "source": "TechCrunch AI",
@@ -617,42 +662,6 @@
       "category": "news",
       "published": "2026-12-03T16:40:08+00:00",
       "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nv",
-      "is_policy": false
-    },
-    {
-      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-      "source": "TechCrunch AI",
-      "category": "news",
-      "published": "2026-12-03T16:27:49+00:00",
-      "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
-      "is_policy": false
-    },
-    {
-      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
-      "source": "TechCrunch AI",
-      "category": "news",
-      "published": "2026-12-03T15:48:02+00:00",
-      "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and politica",
-      "is_policy": false
-    },
-    {
-      "title": "Dew’s new web browser is an Arc alternative with AI agents",
-      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-      "source": "TechCrunch AI",
-      "category": "news",
-      "published": "2026-12-03T15:17:42+00:00",
-      "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
-      "is_policy": false
-    },
-    {
-      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-      "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-      "source": "TechCrunch AI",
-      "category": "news",
-      "published": "2026-12-03T14:20:33+00:00",
-      "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
       "is_policy": false
     },
     {
