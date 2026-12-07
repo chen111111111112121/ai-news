@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T05:13:54.676209+00:00",
+  "generated_at": "2026-12-07T17:53:44.929836+00:00",
   "categories": [
     "news",
     "papers",
@@ -8,30 +8,21 @@
   ],
   "items": [
     {
+      "title": "RinDig / icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "source": "GitHub Trending",
+      "category": "opensource",
+      "published": "2026-12-07T17:53:44+00:00",
+      "summary": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "is_policy": false
+    },
+    {
       "title": "Niko1221 / Strata",
       "url": "https://github.com/Niko1221/Strata",
       "source": "GitHub Trending",
       "category": "opensource",
-      "published": "2026-12-07T05:13:54+00:00",
+      "published": "2026-12-07T17:53:44+00:00",
       "summary": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "is_policy": false
-    },
-    {
-      "title": "jundot / omlx",
-      "url": "https://github.com/jundot/omlx",
-      "source": "GitHub Trending",
-      "category": "opensource",
-      "published": "2026-12-07T05:13:54+00:00",
-      "summary": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-      "is_policy": false
-    },
-    {
-      "title": "jesdga95 / basalt",
-      "url": "https://github.com/jesdga95/basalt",
-      "source": "GitHub Trending",
-      "category": "opensource",
-      "published": "2026-12-07T05:13:54+00:00",
-      "summary": "Local inference engine optimized for NVIDIA Blackwell",
       "is_policy": false
     },
     {
@@ -39,17 +30,26 @@
       "url": "https://github.com/Infisical/infisical",
       "source": "GitHub Trending",
       "category": "opensource",
-      "published": "2026-12-07T05:13:54+00:00",
+      "published": "2026-12-07T17:53:44+00:00",
       "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "is_policy": false
     },
     {
-      "title": "RinDig / icm-architect",
-      "url": "https://github.com/RinDig/icm-architect",
+      "title": "jesdga95 / basalt",
+      "url": "https://github.com/jesdga95/basalt",
       "source": "GitHub Trending",
       "category": "opensource",
-      "published": "2026-12-07T05:13:54+00:00",
-      "summary": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "published": "2026-12-07T17:53:44+00:00",
+      "summary": "Local inference engine optimized for NVIDIA Blackwell",
+      "is_policy": false
+    },
+    {
+      "title": "magnitudedev / magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "source": "GitHub Trending",
+      "category": "opensource",
+      "published": "2026-12-07T17:53:44+00:00",
+      "summary": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "is_policy": false
     },
     {
@@ -57,8 +57,35 @@
       "url": "https://github.com/unslothai/unsloth",
       "source": "GitHub Trending",
       "category": "opensource",
-      "published": "2026-12-07T05:13:54+00:00",
+      "published": "2026-12-07T17:53:44+00:00",
       "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "is_policy": false
+    },
+    {
+      "title": "jundot / omlx",
+      "url": "https://github.com/jundot/omlx",
+      "source": "GitHub Trending",
+      "category": "opensource",
+      "published": "2026-12-07T17:53:44+00:00",
+      "summary": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "is_policy": false
+    },
+    {
+      "title": "jackwener / OpenCLI",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "source": "GitHub Trending",
+      "category": "opensource",
+      "published": "2026-12-07T17:53:44+00:00",
+      "summary": "Make Any Website into CLI & Use your logged-in browser by AI agent.",
+      "is_policy": false
+    },
+    {
+      "title": "tt-a1i / archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "source": "GitHub Trending",
+      "category": "opensource",
+      "published": "2026-12-07T17:53:44+00:00",
+      "summary": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Curso",
       "is_policy": false
     },
     {
@@ -66,279 +93,612 @@
       "url": "https://github.com/BitterSecurity/Decepticon",
       "source": "GitHub Trending",
       "category": "opensource",
-      "published": "2026-12-07T05:13:54+00:00",
+      "published": "2026-12-07T17:53:44+00:00",
       "summary": "Autonomous Hacking Agent for Red Team",
       "is_policy": false
     },
     {
-      "title": "OPPO 欧加电源助手 App 上架苹果 App Store，移动电源状态实时可查",
-      "url": "https://www.ithome.com/1/037/940.htm",
+      "title": "MiniMax 开源 MFlashKV：用国产 SSD 将 KV Cache 成本降低约 99%，已适配华为昇腾 950DT",
+      "url": "https://www.ithome.com/1/038/307.htm",
       "source": "IT之家",
       "category": "news",
-      "published": "2026-12-07T05:07:56+00:00",
-      "summary": "<p>IT之家 12 月 7 日消息，OPPO 宣布旗下“欧加电源助手”App 现已上架苹果 App Store，该 App 由广东欢太科技有限公司推出，是一款面向 OPPO / 一加移动电源的智能管理平台，将运行数据监测、历史记录查询及异常预警等功能整合到手机端。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" s",
+      "published": "2026-12-07T16:28:30+00:00",
+      "summary": "<p>IT之家 12 月 8 日消息，MiniMax 正式开源 MiniMax M4 依赖的高性能加速基础组件 MFlashKV，可以实现加速器直接发起的远端 NVMe SSD 中 KVBlock 异步读写能力。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsupl",
       "is_policy": false
     },
     {
-      "title": "消息称 Square Enix 计划在 TGA 2026 颁奖典礼公布新作《最终幻想 17》，游戏将于 2028 年发售",
-      "url": "https://www.ithome.com/1/037/939.htm",
-      "source": "IT之家",
+      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "source": "TechCrunch AI",
       "category": "news",
-      "published": "2026-12-07T05:01:24+00:00",
-      "summary": "<p>IT之家 12 月 7 日消息，据外媒 Tech4Gamers 报道，Square Enix 计划在即将举行的 TGA 2026 颁奖典礼上正式公布《最终幻想 17》，本作预计于 2028 年发售。</p><p>据爆料，本作将采用一名女性角色作为主角，她以细剑为武器，能够使用风属性能力，战斗风格主打高速与灵活。Square Enix 似乎有意将其打造成《最终幻想》系列新的代表性角色。</p>",
+      "published": "2026-12-07T15:47:33+00:00",
+      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
       "is_policy": false
     },
     {
-      "title": "世界第一跨钢拱桥：凤来大溪河特大桥主体完工，310 米高空完成毫米级“握手”",
-      "url": "https://www.ithome.com/1/037/938.htm",
+      "title": "Apple Watch 解锁有望提速，消息称苹果为配备面容 ID 的 iPhone 测试免等待解锁",
+      "url": "https://www.ithome.com/1/038/305.htm",
       "source": "IT之家",
       "category": "news",
-      "published": "2026-12-07T04:59:34+00:00",
-      "summary": "<p>IT之家 12 月 7 日消息，据央视新闻报道，12 月 6 日，重庆武隆至两江新区高速公路凤来大溪河特大桥圆满完成全部 T 梁施工任务。这座主跨 580 米的上承式钢箱桁架拱桥，<strong>以世界最大跨径飞越峡谷，主体工程宣告完工</strong>。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src",
+      "published": "2026-12-07T15:24:36+00:00",
+      "summary": "<p>IT之家 12 月 7 日消息，据代码发掘者 pdfu 今日爆料，苹果正在为配备面容 ID 的 iPhone 优化 Apple Watch 解锁逻辑，<strong>让手机能够立刻启动 Apple Watch 解锁</strong>。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://i",
       "is_policy": false
     },
     {
-      "title": "消息称 Switch 2 所用 64GB 卡带所用晶圆成本一年暴涨 7 倍，导致任天堂开始逐步推广钥匙卡",
-      "url": "https://www.ithome.com/1/037/937.htm",
+      "title": "苹果海外推出分期购买 iPhone 新模式，逾期不还可能导致手机功能受限",
+      "url": "https://www.ithome.com/1/038/304.htm",
       "source": "IT之家",
       "category": "news",
-      "published": "2026-12-07T04:59:03+00:00",
-      "summary": "<p>IT之家 12 月 7 日消息，任天堂专利观察网站 Nintendo Patents Watch 指出，过去一年，全球 512Gb TLC NAND 闪存晶圆现货价格最高上涨约 7 倍，现货价格在 2025 年 9 月为 2.855 美元<span class=\"exch-money-value\">（IT之家注：现汇率约合 19.1 元人民币）</span>，到 2026 年 9 月已经涨至",
+      "published": "2026-12-07T15:13:27+00:00",
+      "summary": "<p>IT之家 12 月 7 日消息，苹果已在南非等地区推出购买 iPhone 的新模式“管理式融资”（Managed Financing），未来将扩展至更多市场。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/",
       "is_policy": false
     },
     {
-      "title": "LG 电子官宣 CES 2027 举行 \"The Preview\" 活动，展示电视、音频、IT 设备",
-      "url": "https://www.ithome.com/1/037/936.htm",
+      "title": "漫威影业总裁凯文・费奇：《复仇者联盟 5》未使用 AI，对 AI 生成剧本与表演没兴趣",
+      "url": "https://www.ithome.com/1/038/303.htm",
       "source": "IT之家",
       "category": "news",
-      "published": "2026-12-07T04:55:36+00:00",
-      "summary": "<p>IT之家 12 月 7 日消息，LG 电子官方当地时间今日宣布将于 CES 2027 期间（1 月 4~8 日）在拉斯维加斯举行 \"The Preview\" 活动。</p><p>LG 电子旗下 MS（媒体娱乐解决方案）公司将在此次活动上<strong>展示 2027 年款产品阵容</strong>，包括旗舰 OLED 与 Micro RGB 电视、音频、IT 设备。</p><p style=",
+      "published": "2026-12-07T14:56:16+00:00",
+      "summary": "<p>IT之家 12 月 7 日消息，据韩国 YTN 电视台今日报道，漫威影业总裁凯文・费奇表示，《复仇者联盟 5：毁灭之日》未使用 AI，漫威电影迄今也未用 AI 制作。</p><p>被问及是否计划在电影制作中引入生成式 AI 时，费奇回答“我们在漫威电影中还没有使用过 AI”。他补充称，每当新技术出现，电影业要做的是“如何把这些工具用起来，以新的方式讲故事”。</p><p style=\"tex",
       "is_policy": false
     },
     {
-      "title": "美国一初创公司把数据中心扔进太平洋：海浪供电，海水给显卡降温",
-      "url": "https://www.ithome.com/1/037/935.htm",
+      "title": "《无人深空》游戏 XBOX 版将迎重大升级：AMD FSR 4 即将登场，VRR、120Hz 等也在列",
+      "url": "https://www.ithome.com/1/038/302.htm",
       "source": "IT之家",
       "category": "news",
-      "published": "2026-12-07T04:52:18+00:00",
-      "summary": "<p>IT之家 12 月 7 日消息，总部位于美国俄勒冈州的初创公司潘塔拉萨（Panthalassa）已于 11 月下旬用拖船和驳船将其“海洋三号”（Ocean 3）平台运至华盛顿州埃弗里特，在这里完成最后的检测，之后将投放至太平洋海域。该公司提出，可以利用波浪能在海上为人工智能算力提供电力，有望避开传统数据中心建设面临的土地征用、审批延期、电网接入排队以及电力短缺等制约因素。</p><p sty",
+      "published": "2026-12-07T14:54:26+00:00",
+      "summary": "<p>IT之家 12 月 7 日消息，开发商 Hello Games 最近确认，《无人深空》游戏 XBOX 版将迎来重大更新，<strong>未来将支持 AMD FSR 4</strong>。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsupload",
       "is_policy": false
     },
     {
-      "title": "追觅锋行科技苏州公司所持 1300 万元股权被冻结",
-      "url": "https://www.ithome.com/1/037/934.htm",
+      "title": "哈佛研究：美国仅 2.9% 消费者为 AI 付费，OpenAI ChatGPT、谷歌 Gemini 等一年留存率暴跌超 5 成",
+      "url": "https://www.ithome.com/1/038/300.htm",
       "source": "IT之家",
       "category": "news",
-      "published": "2026-12-07T04:48:03+00:00",
-      "summary": "<p>IT之家 12 月 7 日消息，国家企业信用信息公示系统网站显示，追觅锋行科技（苏州）有限公司新增 4 则股权冻结信息，被执行人为该公司，股权所在企业分别为平湖追觅锋行智造有限公司、武汉追觅锋行科技有限公司、平湖追觅锋行贸易有限公司、武汉追觅锋行贸易有限公司。</p><p>其中，冻结股权数额分别为 500 万人民币、600 万人民币、100 万人民币、100 万人民币，<strong>合计 ",
+      "published": "2026-12-07T14:45:09+00:00",
+      "summary": "<p>IT之家 12 月 7 日消息，据《财富》杂志 12 月 6 日报道，哈佛商学院教授马克 · 伊根（Mark Egan）等人于今年十月发表了 NBER 工作论文《生成式 AI 的竞争：来自消费者需求的证据》（Competition in Generative AI: Evidence from Consumer Demand）。</p><p>尽管该论文尚未经过同行评审，但它已经用 1.74 ",
       "is_policy": false
     },
     {
-      "title": "联动《崭新之日》彩蛋：索尼《蜘蛛侠：超越宇宙》“位置已锁定”先导预告发布",
-      "url": "https://www.ithome.com/1/037/932.htm",
+      "title": "Meta 旗下 AI 智能体应用 Muse 登陆欧盟地区 App Store",
+      "url": "https://www.ithome.com/1/038/299.htm",
       "source": "IT之家",
       "category": "news",
-      "published": "2026-12-07T04:43:39+00:00",
-      "summary": "<p>IT之家 12 月 7 日消息，在院线下映约一个半月后，《蜘蛛侠：崭新之日》已于今年 11 月开启网播，登陆爱优腾、B站、华为视频等各大平台。</p><p style=\"text-align: center;\"><a class=\"ithome_super_player\" href=\"https://weibo.com/2724964653/RbXCRoUKv\" target=\"_blank",
+      "published": "2026-12-07T14:42:15+00:00",
+      "summary": "<p>IT之家 12 月 7 日消息，据科技媒体 Macrumors 今天报道，<strong>Meta 旗下 Muse AI 智能体应用现已登陆欧盟地区的 App Store</strong>。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuplo",
       "is_policy": false
     },
     {
-      "title": "消息称大疆 12 月中下旬或迎来第二波涨价，涉运动相机和无人机",
-      "url": "https://www.ithome.com/1/037/930.htm",
+      "title": "微软大幅调整 Win11 笔记本现代待机，承认“自适应休眠”此前表现不佳",
+      "url": "https://www.ithome.com/1/038/298.htm",
       "source": "IT之家",
       "category": "news",
-      "published": "2026-12-07T04:32:26+00:00",
-      "summary": "<p>IT之家 12 月 7 日消息，据新浪科技今日报道，<strong>大疆或将在 12 月中下旬迎来今年第二波涨价</strong>。</p><p>报道称消息人士透露，目前涨价通知已经下发，受涨价影响的产品为<strong>无人机系列和部分运动相机产品</strong>，包括 Osmo Action6、Osmo 360 等，但涨价浮动尚未明确。</p><p>报道提到，接近大疆人士证实了上述消息",
+      "published": "2026-12-07T14:34:51+00:00",
+      "summary": "<p>IT之家 12 月 7 日消息，据科技媒体 Windows Central 今天报道，微软已全面调整 Win11 笔记本合盖后的运行机制，让笔记本不使用时能更可靠地进入睡眠状态，获得更好的电池续航表现。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/ne",
       "is_policy": false
     },
     {
-      "title": "OpenAI 下周在韩国开设其首家快闪店，推广 AI 智能体 Dots",
-      "url": "https://www.ithome.com/1/037/929.htm",
+      "title": "华为计算：让生成快于播放，Atlas 150 加速 MiniMax-H3 实现端到端实时率 < 1",
+      "url": "https://www.ithome.com/1/038/297.htm",
       "source": "IT之家",
       "category": "news",
-      "published": "2026-12-07T04:23:08+00:00",
-      "summary": "<p>IT之家 12 月 7 日消息，据韩联社报道，开发 ChatGPT 的 OpenAI 于当地时间周一宣布，下周将在韩国开设旗下第一家快闪店，推广其人工智能智能体 Dots。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/",
+      "published": "2026-12-07T14:34:06+00:00",
+      "summary": "<p>IT之家 12 月 7 日消息，华为计算今日发文，使用 8 张 Atlas 150 加速卡，5 秒视频生成仅需 4.379 秒，15 秒视频生成仅需 13.859 秒。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/5c",
       "is_policy": false
     },
     {
-      "title": "消息称某厂阔直板工程机搭载 2nm 骁龙 8E6 系列旗舰芯，预计归属荣耀旗下",
-      "url": "https://www.ithome.com/1/037/928.htm",
+      "title": "Epic CEO 斯威尼回怼《堡垒之夜》使用 AI 素材争议：我们全面拥抱 AI",
+      "url": "https://www.ithome.com/1/038/295.htm",
       "source": "IT之家",
       "category": "news",
-      "published": "2026-12-07T04:22:03+00:00",
-      "summary": "<p>IT之家 12 月 7 日消息，博主 @数码闲聊站 今日发文爆料，<strong>某厂阔直板工程机是 2nm 骁龙 8E6 系列旗舰芯（倾向于 SM8950）</strong>，屏幕尺寸为 6.39 英寸，电池容量有望来到 9000mAh（保 8 争 9K）。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"htt",
+      "published": "2026-12-07T14:15:41+00:00",
+      "summary": "<p>IT之家 12 月 7 日消息，据游戏媒体 MP1ST 今天报道，《堡垒之夜》游戏最新赛季引发玩家质疑，有玩家发现新赛季战斗通行证和 Barrier Bay 地图存在生成式 AI 的痕迹。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploa",
       "is_policy": false
     },
     {
-      "title": "蓝戟发布 Arc Pro B65 Super TF-S 32G 显卡，涡轮风扇散热",
-      "url": "https://www.ithome.com/1/037/927.htm",
+      "title": "小米手表 6 预热：支持连续手势操控、新增每日状态评估，12 月 10 日发布",
+      "url": "https://www.ithome.com/1/038/294.htm",
       "source": "IT之家",
       "category": "news",
-      "published": "2026-12-07T04:20:54+00:00",
-      "summary": "<p>IT之家 12 月 7 日消息，蓝戟 (GUNNIR) 本月 4 日发布了专业显卡新品 Arc Pro B65 Super TF-S 32G。这一型号搭载全固态电容与多相数字供电，采用涡轮风扇搭配均热板与高密度鳍片的散热设计。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.c",
+      "published": "2026-12-07T14:15:33+00:00",
+      "summary": "<p>IT之家 12 月 7 日消息，小米手表 6 将于 12 月 10 日晚 7 点发布，官方现已公布新品部分规格。</p><p>据介绍，新品采用高端材质、先进工艺打造，包括航天级钛金属中框、人工蓝宝石玻璃，LIPO 封装工艺带来 1.46mm 超窄边。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://",
       "is_policy": false
     },
     {
-      "title": "特斯拉上海超级工厂第 500 万辆整车下线，撑起全球近半交付",
-      "url": "https://www.ithome.com/1/037/926.htm",
-      "source": "IT之家",
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "source": "TechCrunch AI",
       "category": "news",
-      "published": "2026-12-07T04:13:18+00:00",
-      "summary": "<p>IT之家 12 月 7 日消息，据央视新闻报道，今日（12 月 7 日）上午，特斯拉上海超级工厂迎来第 500 万辆整车下线的重要里程碑。今年 7 月，特斯拉全球整车累计交付量突破 1000 万辆，其中近一半车辆来自上海超级工厂。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome",
+      "published": "2026-12-07T14:09:15+00:00",
+      "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
       "is_policy": false
     },
     {
-      "title": "vivo S70 真机 + 闪光人像专业套装外观曝光，12 月 14 日发布",
-      "url": "https://www.ithome.com/1/037/924.htm",
-      "source": "IT之家",
+      "title": "Cohere updates its open-source transcription model, launches a nano version",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "source": "TechCrunch AI",
       "category": "news",
-      "published": "2026-12-07T04:10:53+00:00",
-      "summary": "<p>IT之家 12 月 7 日消息，博主 @数码闲聊站 刚刚曝光了 vivo S70 真机 + 闪光人像专业套装的外观。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/f49e2b5e-a357-4e8e-b270-c014",
+      "published": "2026-12-07T14:00:00+00:00",
+      "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
       "is_policy": false
     },
     {
-      "title": "马斯克：特斯拉将让优步司机转变为自动驾驶车队所有者",
-      "url": "https://www.ithome.com/1/037/923.htm",
+      "title": "上汽通用五菱：不法分子假借名义发虚假短信，请车主提高警惕",
+      "url": "https://www.ithome.com/1/038/292.htm",
       "source": "IT之家",
       "category": "news",
-      "published": "2026-12-07T04:04:21+00:00",
-      "summary": "<p>IT之家 12 月 7 日消息，Timcast IRL 主持人兼首席执行官 Tim Pool 今日在 X 平台上放出了采访马斯克的最新视频，马斯克在采访中表示，特斯拉将让司机从为优步开车，转变为拥有一支自动驾驶汽车车队。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/",
+      "published": "2026-12-07T13:58:41+00:00",
+      "summary": "<p>IT之家 12 月 7 日消息，上汽通用五菱今日通过官方公众号“五菱银标”发布声明，称有不法分子冒充公司名义向车主发送虚假召回短信，短信中提及的产品召回“纯属虚构”。</p><p>声明称，这些信息谎称车辆零部件存在安全隐患、需办理召回手续，并把不明链接说成上汽通用五菱官网地址，<strong>目的是诱导车主点击链接、提供个人信息</strong>。</p><p>据声明附带的截图，伪造内容至少",
       "is_policy": false
     },
     {
-      "title": "海盗船承认部分 NAUTILUS II 液冷出现漏液：支架压力过大致泵壳开裂，已暂停发货",
-      "url": "https://www.ithome.com/1/037/921.htm",
+      "title": "CoreWeave 拟以每股 60 美元组合价发行股票及认股权证，计划募资约 30 亿美元",
+      "url": "https://www.ithome.com/1/038/291.htm",
       "source": "IT之家",
       "category": "news",
-      "published": "2026-12-07T04:01:42+00:00",
-      "summary": "<p>IT之家 12 月 7 日消息，PC DIY 硬件制造商 CORSAIR（海盗船）北京时间昨日在 Reddit 平台承认，其今年 9 月推出的 <strong>NAUTILUS II 系列处理器一体式液冷散热器出现个别漏液案例</strong>。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"htt",
+      "published": "2026-12-07T13:57:04+00:00",
+      "summary": "<p>IT之家 12 月 7 日消息，AI 云服务商 CoreWeave 今日向美国证券交易委员会（SEC）提交初步招股说明书补充文件，计划发行 700 万股 A 类普通股、5000 万份可分离认股权证，以及 4300 万份预融资认股权证，<strong>相关证券及认股权证行权后可发行的股票合计涉及 9300 万股</strong>。</p><p>每份可分离认股权证可按每股 95 美元<span ",
       "is_policy": false
     },
     {
-      "title": "高德地图：全球首个针对可折叠设计 iPhone 的分屏导航上线，鸿蒙和安卓后续就来",
-      "url": "https://www.ithome.com/1/037/920.htm",
+      "title": "5499 → 4019 元：苹果 iPad mini 8 国补再降，京东多重优惠再降价",
+      "url": "https://www.ithome.com/1/038/290.htm",
       "source": "IT之家",
       "category": "news",
-      "published": "2026-12-07T03:59:59+00:00",
-      "summary": "<p>IT之家 12 月 7 日消息，高德地图官方今日宣布，其为 iPhone Duo 打造的分屏导航今日正式上线。<strong>这也是全球首个针对可折叠设计 iPhone 的分屏导航</strong>。</p><blockquote><ul class=\"medium-size list-paddingleft-2\"><li><p>左边看车道：车道级导航，路口怎么走、该走哪条道，一目了然。</",
+      "published": "2026-12-07T13:43:47+00:00",
+      "summary": "<p>苹果 iPad mini（A20 Pro）搭载 8.5 英寸 OLED 屏幕，比上一代薄了 14%，采用<strong> A20 Pro 芯片</strong>，定价 5499 元起，今日京东国补后低至 4499 元。</p><p>PLUS 会员 12 月 8 日<span class=\"font-color-red\"> <strong>0 点、10 点、14 点、20 点</strong>",
       "is_policy": false
     },
     {
-      "title": "TENKU 推出 PICO 5 口袋电脑：N300 芯片，集成电池、5.5\" FHD 五点触控屏",
-      "url": "https://www.ithome.com/1/037/919.htm",
+      "title": "SQLite 已发布最后一个纯人工编写版本，项目将引入 AI 协作",
+      "url": "https://www.ithome.com/1/038/289.htm",
       "source": "IT之家",
       "category": "news",
-      "published": "2026-12-07T03:50:15+00:00",
-      "summary": "<p>IT之家 12 月 7 日消息，日本企业 TENKU（天空）近日推出了口袋电脑 TENKU PICO 5。其基于英特尔酷睿 i3-N300 八核 \"Alder Lake-N\" 处理器，<strong>配备 5.5\" FHD 五点触控 IPS 屏</strong>。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\"",
+      "published": "2026-12-07T13:32:19+00:00",
+      "summary": "<p>IT之家 12 月 7 日消息，SQLite 作者 Richard Hipp 上周接受 HackerNoon 专访时表示，2026 年 10 月 16 日发布的 SQLite 3.54.1，是最后一个纯人类编写的 SQLite，未来他们的开发工作将引入 AI 模型协助。</p><p>据官方发布说明，SQLite 3.54.1 本身是一个小修复版本，主要解决了 32 位构建中潜在的堆缓冲区溢出",
       "is_policy": false
     },
     {
-      "title": "国漫《雪中悍刀行》12 月 17 日开播，定档 PV 发布",
-      "url": "https://www.ithome.com/1/037/918.htm",
+      "title": "视频生成模型 MAGI-2 API 上线：1080P 每秒 0.5 元，Batch API 每秒 0.3 元",
+      "url": "https://www.ithome.com/1/038/287.htm",
       "source": "IT之家",
       "category": "news",
-      "published": "2026-12-07T03:48:03+00:00",
-      "summary": "<p>IT之家 12 月 7 日消息，腾讯视频动漫频道官方微博今日宣布，<strong>动漫《雪中悍刀行》将于 12 月 17 日开播</strong>。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/ede4317e-c8e",
+      "published": "2026-12-07T13:24:22+00:00",
+      "summary": "<p>IT之家 12 月 7 日消息，<span class=\"link-text-start-with-http\">Sand.ai</span> 三呆科技今日宣布面向国内开发者、AI 创作平台及企业客户开放 <strong>MAGI-2 标准 API 和 Batch API</strong>（离线批量生成接口）。</p><p style=\"text-align: center;\"><img cl",
       "is_policy": false
     },
     {
-      "title": "Khadas 加推 Mind Pro 迷你主机 Ultra X9 388H + 96GB 配置，3799 美元",
-      "url": "https://www.ithome.com/1/037/907.htm",
+      "title": "IBM 将举办系列活动，加速企业后量子密码迁移",
+      "url": "https://www.ithome.com/1/038/286.htm",
       "source": "IT之家",
       "category": "news",
-      "published": "2026-12-07T03:30:17+00:00",
-      "summary": "<p>IT之家 12 月 7 日消息，开源硬件厂商 Khadas 本月初正式推出了 Mind Pro 迷你主机的英特尔酷睿 Ultra X9 处理器 388H + 96GB LPDDR5X-9600 + 2TB M.2 2230 PCIe Gen4 SSD 配置。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" sr",
+      "published": "2026-12-07T13:10:26+00:00",
+      "summary": "<p>IT之家 12 月 7 日消息，IBM 今日宣布启动系列活动，<strong>帮助企业和政府加快向后量子密码学（PQC）转移</strong>。美国国家安全局（NSA）和英国国家网络安全中心（NCSC）曾在此前发布指令，要求加快相关迁移工作。</p><p>IBM 表示，AI 领域近期取得的进展，正帮助研究人员发现新的加密攻击方式。各组织不能等到具备容错能力的量子计算机问世后才采取行动。替换存",
       "is_policy": false
     },
     {
-      "title": "地瓜机器人 CEO 王丛：芯片累计出货破 1000 万，明年将发三款“旭日 7”系列芯片",
-      "url": "https://www.ithome.com/1/037/903.htm",
+      "title": "新版冷热饮水机国家标准发布，新增即热式饮水机升温时间考核等",
+      "url": "https://www.ithome.com/1/038/285.htm",
       "source": "IT之家",
       "category": "news",
-      "published": "2026-12-07T03:27:34+00:00",
-      "summary": "<p>IT之家 12 月 7 日消息，据新浪科技报道，在今日的 DDC 2026 地瓜机器人开发者大会上，地瓜机器人 CEO 王丛公布了公司过去一年的业务进展，并披露了新一代芯片产品规划。按照计划，地瓜机器人将于明年上半年推出三款旭日 7 系列芯片，分别面向不同类型的机器人及智能硬件应用，最高算力达到 100 TOPS。</p><p style=\"text-align: center;\"><img",
-      "is_policy": false
-    },
-    {
-      "title": "让 AI 给最近 500 年的数万篇数学论文挑错，谷歌 DeepMind 开源 Formal Papers",
-      "url": "https://www.ithome.com/1/037/898.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-07T03:25:11+00:00",
-      "summary": "<p>IT之家 12 月 7 日消息，据 X（推特）用户 Binkg 发现，<strong>谷歌已经将自 1500 年到 2026 年的约 2 万 4 千篇数学与计算机科学论文用机器进行了形式化验证</strong>。</p><p>Lean 形式化、文档以及逐篇论文说明均由 AI 系统自主生成，这一成果被谷歌在 12 月 2 日到 4 日之间上传到 Github 的 43 个仓库内。<strong",
-      "is_policy": false
-    },
-    {
-      "title": "荣耀推出 HONOR Life 便携式冲牙器 HKC1：提供 3 款喷头、续航达 140 天，260 元（国补后 199 元）",
-      "url": "https://www.ithome.com/1/037/884.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-07T03:17:27+00:00",
-      "summary": "<p>IT之家 12 月 7 日消息，荣耀现已在京东上架 HONOR Life 便携式冲牙器，定价为 260 元，部分地区国补后低至 199 元。</p><dir><a contenteditable=\"false\" href=\"https://u.jd.com/maWnpeY\" target=\"_blank\"><span class=\"card main-site\"><span class=\"c",
-      "is_policy": false
-    },
-    {
-      "title": "日企 mouse 发布无风扇 14\" 笔电：搭载英特尔酷睿 5 320，质量 1.27kg",
-      "url": "https://www.ithome.com/1/037/883.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-07T03:15:16+00:00",
-      "summary": "<p>IT之家 12 月 7 日消息，日本 PC 企业 MouseComputer 近日推出了 14\" <strong>无风扇被动散热</strong>笔记本电脑 A4-I5U01SR-C。</p><p>其基于英特尔<strong>酷睿 5 320</strong> \"Wildcat Lake\" 六核处理器，配备 1920×1200 60Hz 显示面板，内置 40Whr 电池，厚度 19.7mm，",
-      "is_policy": false
-    },
-    {
-      "title": "《守望先锋》游戏宣布联动《猪猪侠》，全新输出英雄哈德逊本周上线",
-      "url": "https://www.ithome.com/1/037/882.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-07T03:09:10+00:00",
-      "summary": "<p>IT之家 12 月 7 日消息，《守望先锋》游戏 12 月 6 日宣布，<strong>与《猪猪侠》的联动即将登场</strong>。“化身猪猪侠，勇敢向前进，更多联动内容敬请期待。”</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/20",
-      "is_policy": false
-    },
-    {
-      "title": "进一步打通苹果生态：华为鸿蒙 7 系统“130”版本再曝新特性，文件管理新增 iCloud 访问入口",
-      "url": "https://www.ithome.com/1/037/881.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-07T03:07:39+00:00",
-      "summary": "<p>IT之家 12 月 7 日消息，<strong>华为鸿蒙 HarmonyOS 7.0.0.130 版本已开启陆续推送</strong>，首批适配机型覆盖 Mate 80 系列、Pura X Max、MatePad Mini 等。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.",
-      "is_policy": false
-    },
-    {
-      "title": "高驰 COROS VERTIX 4 智能手表发售：内置冷白光手电筒、10ATM 防水，5499 元（国补后 4999 元）",
-      "url": "https://www.ithome.com/1/037/880.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-07T03:06:01+00:00",
-      "summary": "<p>IT之家 12 月 7 日消息，高驰旗下 COROS VERTIX 4 智能手表国行现已在京东发售，该产品主要面向户外探险与运动训练用途，主打手电筒、等高线地图及续航能力，定价 5499 元（标配 1+1 双表带），国补后 4999 元。</p><dir><a contenteditable=\"false\" href=\"https://u.jd.com/m1WW5to\" target=\"_b",
-      "is_policy": false
-    },
-    {
-      "title": "参展装备超 3000 件！第十六届中国国际航空航天博览会在广东珠海开幕",
-      "url": "https://www.ithome.com/1/037/879.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-07T02:52:41+00:00",
-      "summary": "<p>IT之家 12 月 7 日消息，据央视新闻报道，第十六届中国国际航空航天博览会（中国航展）12 月 7 日上午在广东珠海开幕。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/2347cd25-ab1f-47d1-bf10",
-      "is_policy": false
-    },
-    {
-      "title": "小米米家冰箱巨能装 Pro 508L 十字全域离子净化 4.0 发售：508L 容积、抗菌内胆，3293 元（国补后 2799 元）",
-      "url": "https://www.ithome.com/1/037/878.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-07T02:49:34+00:00",
-      "summary": "<p>IT之家 12 月 7 日消息，小米米家冰箱巨能装 Pro 508L 十字全域离子净化 4.0 现已经在京东发售，定价为 3293 元，国补后 2799 元。</p><dir><a contenteditable=\"false\" href=\"https://u.jd.com/mDWDWMp\" target=\"_blank\"><span class=\"card main-site\"><span",
-      "is_policy": false
-    },
-    {
-      "title": "消息称日本不计划实施基于年龄的全面社交媒体禁令，将要求平台加强年龄核验",
-      "url": "https://www.ithome.com/1/037/877.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-07T02:48:58+00:00",
-      "summary": "<p>IT之家 12 月 7 日消息，据《日经亚洲》当地时间 3 日报道，<strong>日本不计划实施基于年龄的全面社交媒体禁令</strong>，但将要求平台加强年龄核验。</p><p>根据该媒体掌握的一份日本儿童家庭厅报告草案，顾问团队认为“<strong>几乎没有科学证据支持对互联网使用实施全面限制</strong>”，更应该制定针对特定年龄段和服务的专项监管规定，如果平台违反相关规定则可",
+      "published": "2026-12-07T13:10:17+00:00",
+      "summary": "<p>IT之家 12 月 7 日消息，市场监管总局今日发文称，冷热饮水机凭借安装灵活、取水便捷的优势，市场规模稳步增长。近日，市场监管总局（国家标准委）修订发布《冷热饮水机》（GB/T 22090—2026）国家标准，规定了冷热饮水机的性能要求和试验方法，将推动产品提质升级，持续改善消费体验。IT之家附主要内容如下：</p><p class=\"text-tag\">强化产品核心性能。更新热水、冷水出",
       "is_policy": true
+    },
+    {
+      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+      "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+      "source": "MIT Tech Review",
+      "category": "news",
+      "published": "2026-12-07T13:10:00+00:00",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. OpenAI’s chief scientist: “We must establish a sto",
+      "is_policy": false
+    },
+    {
+      "title": "华为乾崑：HUAWEI XSCENE 车载激光投影未来将解锁歌词滚动、小艺互动等功能",
+      "url": "https://www.ithome.com/1/038/284.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-07T13:05:03+00:00",
+      "summary": "<p>IT之家 12 月 7 日消息，华为乾崑智能汽车解决方案今日发文，HUAWEI XSCENE 车载激光投影再升级，带来全新椅背精灵，支持上车尊享迎宾、行车信息常显、下车安全提醒。</p><p>官方还透露，HUAWEI XSCENE 车载激光投影<strong>未来还将解锁歌词滚动、小艺互动等更多功能</strong>。</p><p style=\"text-align: center;\"><i",
+      "is_policy": false
+    },
+    {
+      "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      "source": "TechCrunch AI",
+      "category": "news",
+      "published": "2026-12-07T13:00:00+00:00",
+      "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+      "is_policy": false
+    },
+    {
+      "title": "TrendForce 数据：五大企业级固态硬盘制造商 2026Q3 相关营收环比 +48.2%",
+      "url": "https://www.ithome.com/1/038/282.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-07T12:47:42+00:00",
+      "summary": "<p>IT之家 12 月 7 日消息，TrendForce（集邦）今日指出，企业级固态硬盘 (eSSD) 市场在 2026 年第 3 季度实现强劲增值：合约价格环比增幅近 20%，<strong>五大业者相关营收更是环比大增 48.2%</strong>。</p><p>eSSD 市场在 2026Q3 同时经历北美客户持续扩大智能体服务、部分其它市场积极建立库存的影响，整体呈现产销两旺的态势。然而到",
+      "is_policy": false
+    },
+    {
+      "title": "微软 CEO 纳德拉：企业使用最好的前沿 AI 模型未必会带来提升，动态调度更重要",
+      "url": "https://www.ithome.com/1/038/280.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-07T12:46:45+00:00",
+      "summary": "<p>IT之家 12 月 7 日消息，微软 CEO 萨提亚 · 纳德拉于当地时间 12 月 6 日在他的个人博客 sn scratchpad 发表了长文《<strong>智能的两大前沿</strong>》（The Two Frontiers of Intelligence），并在 X（推特）平台上同步发布。</p><p>在文章中，纳德拉认为目前 AI 模型能力已经绰绰有余，<strong>加大投入",
+      "is_policy": false
+    },
+    {
+      "title": "汇顶科技推出新一代安全芯片 GSE30，具备经典密码和后量子密码能力",
+      "url": "https://www.ithome.com/1/038/279.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-07T12:44:59+00:00",
+      "summary": "<p>IT之家 12 月 7 日消息，汇顶科技今日宣布，在 AI 应用加速落地、后量子迁移提速的背景下，推出新一代安全芯片 GSE30，将经典密码兼容、后量子硬件加速与芯片内安全连接能力整合在一起，帮助智能设备兼顾当前应用与未来升级。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.",
+      "is_policy": false
+    },
+    {
+      "title": "SpaceX 回应“与特斯拉 3.5 万亿美元并购告吹”：继续专注于执行独立运营的战略与使命",
+      "url": "https://www.ithome.com/1/038/278.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-07T12:43:21+00:00",
+      "summary": "<p>IT之家 12 月 7 日消息，12 月 7 日，SpaceX 在提交给美国证券交易委员会的文件中披露，公司董事会特别委员会此前一直在评估与特斯拉潜在合并的可能性，但双方经过讨论后，<strong>未能就交易价格及其他条款达成一致</strong>。因此，特别委员会决定终止对与特斯拉合并方案的评估，SpaceX 董事会已解散该委员会。</p><p>SpaceX 表示，<strong>公司将继",
+      "is_policy": false
+    },
+    {
+      "title": "消息称三星电子晶圆代工向现代汽车提议升级 ADAS 芯片工艺至 2nm",
+      "url": "https://www.ithome.com/1/038/277.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-07T12:36:19+00:00",
+      "summary": "<p>IT之家 12 月 7 日消息，韩媒 ZDNET Korea 当地时间今日报道称，三星电子旗下晶圆代工业务已向客户现代汽车提议，<strong>希望将 ADAS（高级驾驶辅助系统）芯片的工艺从此前规划的 5nm 升级至 2nm</strong>。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"htt",
+      "is_policy": false
+    },
+    {
+      "title": "吉利银河 TT 上市 88 天交付突破 3 万台，限时先享价 12.99 万元起",
+      "url": "https://www.ithome.com/1/038/276.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-07T12:32:59+00:00",
+      "summary": "<p>IT之家 12 月 7 日消息，@银河TT产品经理 今日宣布，银河 TT 上市 88 天，交付突破 30,000 台。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/65ed98a9-b27d-4cad-b",
+      "is_policy": false
+    },
+    {
+      "title": "中国科学院通报“中国天眼”付费参观：全面停止有偿参观，15 人被处理",
+      "url": "https://www.ithome.com/1/038/272.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-07T12:30:20+00:00",
+      "summary": "<p>IT之家 12 月 7 日消息，据央视新闻报道，今天，中国科学院发布情况通报。</p><p>今年 10 月 10 日，有网民反映游客付费入住特定酒店可进入“中国天眼”基地参观，引起广泛关注。中国科学院高度重视，迅速成立调查工作组赴现场核查。</p><p>经查，国家天文台管理监督失职，所属天宇公司违规允许游客有偿进入“中国天眼”基地参观。<strong>“中国天眼”基地办公室执行参观审批、安检",
+      "is_policy": false
+    },
+    {
+      "title": "Welcome to the age of AI paranoia",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+      "source": "The Verge AI",
+      "category": "news",
+      "published": "2026-12-07T12:30:00+00:00",
+      "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren'",
+      "is_policy": false
+    },
+    {
+      "title": "含产线操作工：比亚迪为现有百万员工全员缴纳五险一金，去年缴纳社保超 200 亿元",
+      "url": "https://www.ithome.com/1/038/271.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-07T12:22:26+00:00",
+      "summary": "<p>IT之家 12 月 7 日消息，比亚迪集团-品牌及公关处总经理李云飞今日发文，介绍比亚迪社保缴纳情况。</p><p>据介绍，<strong>比亚迪为现有百万员工（含产线操作工）全员缴纳五险一金</strong>。根据内部薪酬数据统计，2025 年比亚迪为员工缴纳社会保险费超过 200 亿元，其中基本养老保险超 130 亿元。</p><blockquote><p>公司此举也受到了国家税务总局的",
+      "is_policy": false
+    },
+    {
+      "title": "人类史上最大并购案告吹？特斯拉与 SpaceX 终止业务合并谈判，盘前跌超 10%",
+      "url": "https://www.ithome.com/1/038/259.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-07T11:58:41+00:00",
+      "summary": "<p>IT之家 12 月 7 日消息，特斯拉 12 月 7 日向美国证券交易委员会（SEC）提交 8-K 文件，宣布终止与 SpaceX 就潜在业务合并的谈判，双方未能就估值等交易条款达成一致。截至IT之家发文，特斯拉美股盘前一度跌超 10%。</p><p>据文件披露，特斯拉董事会此前成立特别委员会，目的是探索通过业务合并等方式深化与 SpaceX 的关系；两家公司各自的特别委员会随后就潜在合并的",
+      "is_policy": false
+    },
+    {
+      "title": "游戏制作人山内一典：暂时没有计划推出《跑车浪漫旅》新作",
+      "url": "https://www.ithome.com/1/038/258.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-07T11:53:40+00:00",
+      "summary": "<p>IT之家 12 月 7 日消息，《跑车浪漫旅 7》发售即将满 5 周年，本作销量已超过 1300 万份，是索尼 PS5 平台最畅销的独占游戏之一。该系列游戏制作人山内一典最近接受日媒《Fami 通》采访，<strong>称目前不着急推出新作</strong>。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" s",
+      "is_policy": false
+    },
+    {
+      "title": "24.98 万元，2026 款理想 i6 首个完整交付月突破 20000 辆",
+      "url": "https://www.ithome.com/1/038/257.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-07T11:52:00+00:00",
+      "summary": "<p>IT之家 12 月 7 日消息，理想汽车今日宣布，2026 款理想 i6 首个完整交付月突破 20,000 辆。88.9% 一年保值率，位列 2026 年 10 月纯电车型第一。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfile",
+      "is_policy": false
+    },
+    {
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "source": "MIT Tech Review",
+      "category": "news",
+      "published": "2026-12-07T11:21:08+00:00",
+      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arm",
+      "is_policy": false
+    },
+    {
+      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+      "url": "https://arxiv.org/abs/2612.06323",
+      "source": "arXiv cs.AI",
+      "category": "papers",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06323v1 Announce Type: new \nAbstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts t",
+      "is_policy": false
+    },
+    {
+      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+      "url": "https://arxiv.org/abs/2612.06327",
+      "source": "arXiv cs.AI",
+      "category": "papers",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06327v1 Announce Type: new \nAbstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence d",
+      "is_policy": false
+    },
+    {
+      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+      "url": "https://arxiv.org/abs/2612.06334",
+      "source": "arXiv cs.AI",
+      "category": "papers",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06334v1 Announce Type: new \nAbstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow com",
+      "is_policy": false
+    },
+    {
+      "title": "OwnPI: Your Own Principal Investigator",
+      "url": "https://arxiv.org/abs/2612.06341",
+      "source": "arXiv cs.AI",
+      "category": "papers",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06341v1 Announce Type: new \nAbstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains ch",
+      "is_policy": false
+    },
+    {
+      "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
+      "url": "https://arxiv.org/abs/2612.06345",
+      "source": "arXiv cs.AI",
+      "category": "papers",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06345v1 Announce Type: new \nAbstract: In process mining, precision assesses how much behaviour permitted by a process model is unsupported by the observed event log. We propose Language-Mas",
+      "is_policy": false
+    },
+    {
+      "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
+      "url": "https://arxiv.org/abs/2612.06351",
+      "source": "arXiv cs.AI",
+      "category": "papers",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06351v1 Announce Type: new \nAbstract: Average treatment effect (ATE) estimation is central to causal inference, but extending it to settings with open-ended text covariates is not straightf",
+      "is_policy": false
+    },
+    {
+      "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
+      "url": "https://arxiv.org/abs/2612.06375",
+      "source": "arXiv cs.AI",
+      "category": "papers",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06375v1 Announce Type: new \nAbstract: Memory is essential for LLM agents to retain and reuse information, but reliable associative access remains challenging over extended interactions. Rel",
+      "is_policy": false
+    },
+    {
+      "title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
+      "url": "https://arxiv.org/abs/2612.06379",
+      "source": "arXiv cs.AI",
+      "category": "papers",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06379v1 Announce Type: new \nAbstract: We propose four compositional levels of intelligence as a framework for interpreting machine learning models: Recognition, Behavior, Decision, and Pred",
+      "is_policy": false
+    },
+    {
+      "title": "From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades",
+      "url": "https://arxiv.org/abs/2612.06384",
+      "source": "arXiv cs.AI",
+      "category": "papers",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06384v1 Announce Type: new \nAbstract: Large language models (LLMs) are widely used as judges, yet controlling their error rates in online settings remains challenging. Existing selective ju",
+      "is_policy": false
+    },
+    {
+      "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
+      "url": "https://arxiv.org/abs/2612.06385",
+      "source": "arXiv cs.AI",
+      "category": "papers",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06385v1 Announce Type: new \nAbstract: In self-evolving agents, edits to the scaffolding around a large language model (LLM) can pass the same regression tests yet yield different decisions ",
+      "is_policy": false
+    },
+    {
+      "title": "Unlabeled Prompt Optimization Through Multi-Agent Clustering of Execution Trajectories",
+      "url": "https://arxiv.org/abs/2612.06387",
+      "source": "arXiv cs.AI",
+      "category": "papers",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06387v1 Announce Type: new \nAbstract: Large language models (LLMs) are used in a growing number of applications and systems, and they increasingly work on their own as agents rather than as",
+      "is_policy": false
+    },
+    {
+      "title": "Exploiting Learned Routing Patterns for Efficient Mixture-of-Experts Inference",
+      "url": "https://arxiv.org/abs/2612.06435",
+      "source": "arXiv cs.AI",
+      "category": "papers",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06435v1 Announce Type: new \nAbstract: Mixture-of-Experts (MoE) models activate only a few experts per token, but their learned routers send far more tokens to some experts than to others. U",
+      "is_policy": false
+    },
+    {
+      "title": "Mimicking Human Solving Techniques for the Rubik's Cube",
+      "url": "https://arxiv.org/abs/2612.06477",
+      "source": "arXiv cs.AI",
+      "category": "papers",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06477v1 Announce Type: new \nAbstract: Shortest-path solvers of the Rubik's Cube explore move combinations beyond what a human can reason through during a solve. In this paper, we introduce ",
+      "is_policy": false
+    },
+    {
+      "title": "Acquiring Formal Temporal-Abstraction and Therapy-Planning Knowledge from Free-Text Clinical Guidelines Using Large Language Models",
+      "url": "https://arxiv.org/abs/2612.06494",
+      "source": "arXiv cs.AI",
+      "category": "papers",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06494v1 Announce Type: new \nAbstract: Guideline-based decision support requires the knowledge in free-text clinical guidelines to be converted into explicit, machine-comprehensible form. We",
+      "is_policy": false
+    },
+    {
+      "title": "What a Model Evaluation Score Hides: Auditable Evidence from a Political-Questionnaire Study of Large Language Models",
+      "url": "https://arxiv.org/abs/2612.06496",
+      "source": "arXiv cs.AI",
+      "category": "papers",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06496v1 Announce Type: new \nAbstract: Under the EU AI Act, providers of general-purpose AI models with systemic risk must run state-of-the-art evaluations and document their results and lim",
+      "is_policy": false
+    },
+    {
+      "title": "Enhancing Reasoning Reliability in LLMs with Tandem Training: Chess as a Model System",
+      "url": "https://arxiv.org/abs/2612.06546",
+      "source": "arXiv cs.AI",
+      "category": "papers",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06546v1 Announce Type: new \nAbstract: Reinforcement learning with verifiable rewards (RLVR) can improve downstream performance, yet prior work has reported inconsistencies between models' r",
+      "is_policy": false
+    },
+    {
+      "title": "Foundation Modeling for Payment Intelligence",
+      "url": "https://arxiv.org/abs/2612.06555",
+      "source": "arXiv cs.AI",
+      "category": "papers",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06555v1 Announce Type: new \nAbstract: Decision-making in payment increasingly relies on heterogeneous transaction data, including text, graphs, tables, and temporal sequences. Building inte",
+      "is_policy": false
+    },
+    {
+      "title": "Bayesian Models for Clinical Decisions over Multi-Modal Data in Oncology",
+      "url": "https://arxiv.org/abs/2612.06564",
+      "source": "arXiv cs.AI",
+      "category": "papers",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06564v1 Announce Type: new \nAbstract: Large language models (LLMs) are increasingly evaluated as clinical reasoners, but studies comparing them with Bayesian decision models and domain-spec",
+      "is_policy": false
+    },
+    {
+      "title": "Calibrated Closed-Form Direct Knowledge Editing in Language Models",
+      "url": "https://arxiv.org/abs/2612.06650",
+      "source": "arXiv cs.AI",
+      "category": "papers",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06650v1 Announce Type: new \nAbstract: BRaiN trains, serves, and edits language models without additional training runs for editing. It writes and erases factual associations, preserves sele",
+      "is_policy": false
+    },
+    {
+      "title": "MeterPrint: Black-Box LLM Identification via Token-Usage Side Channels",
+      "url": "https://arxiv.org/abs/2612.06667",
+      "source": "arXiv cs.AI",
+      "category": "papers",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06667v1 Announce Type: new \nAbstract: Commercial LLM access increasingly passes through resellers and routing layers, and a client typically cannot be certain which LLM version serves an en",
+      "is_policy": false
+    },
+    {
+      "title": "Making Generative Protein Language Models Faster and Less Repetitive with Post-Training",
+      "url": "https://arxiv.org/abs/2612.06694",
+      "source": "arXiv cs.AI",
+      "category": "papers",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06694v1 Announce Type: new \nAbstract: Generative protein language models such as DPLM can exhibit degenerate collapse during generation, producing full sequences of repeats. Inspired by les",
+      "is_policy": false
+    },
+    {
+      "title": "EBM: Evolving Belief Memory for Continual Learning Agents",
+      "url": "https://arxiv.org/abs/2612.06712",
+      "source": "arXiv cs.AI",
+      "category": "papers",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06712v1 Announce Type: new \nAbstract: Continual learning agents operating in environments with shared latent structure may need to carry forward reusable propositions whose evidential suppo",
+      "is_policy": false
+    },
+    {
+      "title": "Discovery Net: Aligning Incentives for Open, Cumulative AI Research",
+      "url": "https://arxiv.org/abs/2612.06715",
+      "source": "arXiv cs.AI",
+      "category": "papers",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06715v1 Announce Type: new \nAbstract: Research agents can make useful mathematical progress long before a problem is solved, yet isolated runs repeat deductions and dead ends, while publica",
+      "is_policy": false
+    },
+    {
+      "title": "AIX: Accessibility Tree-Based User Intent Extraction from Mobile UI Trajectories",
+      "url": "https://arxiv.org/abs/2612.06724",
+      "source": "arXiv cs.AI",
+      "category": "papers",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06724v1 Announce Type: new \nAbstract: Understanding user intent from UI interaction trajectories is essential for proactive and personalized human-AI interaction on mobile devices. Existing",
+      "is_policy": false
+    },
+    {
+      "title": "AWE-bench: Evaluating How Reliably LLM Agents Edit Language Model Weights",
+      "url": "https://arxiv.org/abs/2612.06726",
+      "source": "arXiv cs.AI",
+      "category": "papers",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06726v1 Announce Type: new \nAbstract: Single demonstrations show that an LLM agent can repair a language model by editing its weights, but not how often this works or how far a result can b",
+      "is_policy": false
+    },
+    {
+      "title": "Unified Continuous Diffusion for Multimodal Modeling",
+      "url": "https://arxiv.org/abs/2612.06732",
+      "source": "arXiv cs.AI",
+      "category": "papers",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06732v1 Announce Type: new \nAbstract: Recent unified multimodal models (UMMs) unify the modalities but not how they are generated: they model language with autoregressive next-token predict",
+      "is_policy": false
+    },
+    {
+      "title": "CoEvo-RSI: A Recursive Self-Improvement Framework for Long-Horizon Model--Harness Co-Evolution",
+      "url": "https://arxiv.org/abs/2612.06756",
+      "source": "arXiv cs.AI",
+      "category": "papers",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06756v1 Announce Type: new \nAbstract: LLM-based agents now often couple a foundation model with an execution harness that determines what the model observes and how its actions are carried ",
+      "is_policy": false
+    },
+    {
+      "title": "Mitigating the Fairness Steering Tax by Complementing Prompting with Adaptive Activation Steering",
+      "url": "https://arxiv.org/abs/2612.06759",
+      "source": "arXiv cs.AI",
+      "category": "papers",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06759v1 Announce Type: new \nAbstract: Prompt-based and representation-based steering offer effective means of controlling large language model (LLM) behavior at inference time, yet their co",
+      "is_policy": false
+    },
+    {
+      "title": "ReLPO: Resolution-Lifted Policy Optimization for RL Post-Training of Autoregressive--Diffusion Language Models",
+      "url": "https://arxiv.org/abs/2612.06768",
+      "source": "arXiv cs.AI",
+      "category": "papers",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06768v1 Announce Type: new \nAbstract: Autoregressive (AR)--diffusion hybrid language models combine revisable latent refinement with irreversible token realization, creating a distinct chal",
+      "is_policy": true
+    },
+    {
+      "title": "Search, Edit, and Fold: LLM-Guided MSA Optimization for Protein Conformation Prediction",
+      "url": "https://arxiv.org/abs/2612.06780",
+      "source": "arXiv cs.AI",
+      "category": "papers",
+      "published": "2026-12-07T05:00:00+00:00",
+      "summary": "arXiv:2612.06780v1 Announce Type: new \nAbstract: Accurately identifying alternative protein conformations remains a fundamental challenge, particularly when functionally relevant states are encoded by",
+      "is_policy": false
     },
     {
       "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
@@ -611,15 +971,6 @@
       "is_policy": false
     },
     {
-      "title": "Rumors of the encryption AI apocalypse keep coming",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-      "source": "The Verge AI",
-      "category": "news",
-      "published": "2026-12-03T22:59:14+00:00",
-      "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanc",
-      "is_policy": false
-    },
-    {
       "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
       "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
       "source": "TechCrunch AI",
@@ -629,21 +980,111 @@
       "is_policy": false
     },
     {
-      "title": "The most important indicator in AI hasn’t turned red yet",
-      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-      "source": "TechCrunch AI",
-      "category": "news",
-      "published": "2026-12-03T19:59:55+00:00",
-      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+      "title": "AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems",
+      "url": "https://huggingface.co/papers/2612.06945",
+      "source": "HF Papers",
+      "category": "papers",
+      "published": "2026-12-03T19:00:00+00:00",
+      "summary": "AI agents increasingly act on behalf of people and will soon interact with agents acting for others. Two such agents can find opportunities that neither person knew to look for, but only by disclosing",
       "is_policy": false
     },
     {
-      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-      "source": "TechCrunch AI",
-      "category": "news",
-      "published": "2026-12-03T19:52:11+00:00",
-      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+      "title": "Beyond Pixels: Grounding Video World Models with State-Centric Information",
+      "url": "https://huggingface.co/papers/2612.07837",
+      "source": "HF Papers",
+      "category": "papers",
+      "published": "2026-12-03T19:00:00+00:00",
+      "summary": "Video world models are trained to predict future video frames from a stream of input actions, with the hope of unlocking fast, interactive and physics-accurate simulation environments from video data ",
+      "is_policy": false
+    },
+    {
+      "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+      "url": "https://huggingface.co/papers/2612.07857",
+      "source": "HF Papers",
+      "category": "papers",
+      "published": "2026-12-03T19:00:00+00:00",
+      "summary": "Self-evolving LLM agents write procedures and memory notes from their own interactions and reuse them on later requests. Nothing restricts a lesson learned while serving one authorization context to t",
+      "is_policy": false
+    },
+    {
+      "title": "The Style of Thinking: Linguistic Fingerprints of Reasoning Traces",
+      "url": "https://huggingface.co/papers/2612.07718",
+      "source": "HF Papers",
+      "category": "papers",
+      "published": "2026-12-03T19:00:00+00:00",
+      "summary": "Reasoning models generate extended chains of thought before producing a final answer, yet little is known about how linguistic characteristics model the style of thinking. We introduce a framework to ",
+      "is_policy": false
+    },
+    {
+      "title": "Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models",
+      "url": "https://huggingface.co/papers/2612.07331",
+      "source": "HF Papers",
+      "category": "papers",
+      "published": "2026-12-03T19:00:00+00:00",
+      "summary": "That a refused attack colours later answers is expected of a model that reads the whole conversation; what carries it forward inside the model, and whether its cost can be removed without losing its p",
+      "is_policy": false
+    },
+    {
+      "title": "The Balloon Effect: Subliminal Traits Always Slip Through the Channel Left Open",
+      "url": "https://huggingface.co/papers/2611.02509",
+      "source": "HF Papers",
+      "category": "papers",
+      "published": "2026-12-03T19:00:00+00:00",
+      "summary": "Language models trained on the outputs of other models can acquire traits that those outputs never mention, such as a preference for an animal carried by lists of numbers. Such subliminal learning can",
+      "is_policy": false
+    },
+    {
+      "title": "Asynchronous Agentic Poisoning",
+      "url": "https://huggingface.co/papers/2612.06851",
+      "source": "HF Papers",
+      "category": "papers",
+      "published": "2026-12-03T19:00:00+00:00",
+      "summary": "LLM agents are increasingly studied as systems that can self-evolve during deployment. A representative mechanism for realizing self-evolution is memory evolution, where agents maintain evolving memor",
+      "is_policy": false
+    },
+    {
+      "title": "StereoViT: Stereo Vision Transformer for Robust Robot Manipulation",
+      "url": "https://huggingface.co/papers/2612.07985",
+      "source": "HF Papers",
+      "category": "papers",
+      "published": "2026-12-03T19:00:00+00:00",
+      "summary": "Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet unlike monocular vision, stereo lacks a",
+      "is_policy": false
+    },
+    {
+      "title": "Motion-Language Alignment Without Paired Motion-Text Supervision",
+      "url": "https://huggingface.co/papers/2612.06960",
+      "source": "HF Papers",
+      "category": "papers",
+      "published": "2026-12-03T19:00:00+00:00",
+      "summary": "Learning motion--language embeddings typically requires costly paired annotations that limit scalability and generalization. We propose a method that transfers knowledge from a frozen video--language ",
+      "is_policy": false
+    },
+    {
+      "title": "BennuFork: Scaling Agent Forks at Development Time for LLM-Free Robot Policies",
+      "url": "https://huggingface.co/papers/2612.07080",
+      "source": "HF Papers",
+      "category": "papers",
+      "published": "2026-12-03T19:00:00+00:00",
+      "summary": "The strongest entries on robot manipulation benchmarks spend their compute at inference, calling a large model at every step. We spend it at development time instead: coding agents write the robot con",
+      "is_policy": false
+    },
+    {
+      "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+      "url": "https://huggingface.co/papers/2612.07941",
+      "source": "HF Papers",
+      "category": "papers",
+      "published": "2026-12-03T19:00:00+00:00",
+      "summary": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perce",
+      "is_policy": true
+    },
+    {
+      "title": "Beyond Generative Modeling: Harnessing Visual Latent Dynamics for Action Learning",
+      "url": "https://huggingface.co/papers/2612.07087",
+      "source": "HF Papers",
+      "category": "papers",
+      "published": "2026-12-03T19:00:00+00:00",
+      "summary": "World-action models (WAMs) seek to improve robot policies by generating future observations, but visual generative modeling is computationally costly and targets flow velocities along denoising trajec",
       "is_policy": false
     },
     {
@@ -680,24 +1121,6 @@
       "category": "papers",
       "published": "2026-12-03T19:00:00+00:00",
       "summary": "Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is gov",
-      "is_policy": false
-    },
-    {
-      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-      "source": "TechCrunch AI",
-      "category": "news",
-      "published": "2026-12-03T17:36:34+00:00",
-      "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
-      "is_policy": false
-    },
-    {
-      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-      "source": "TechCrunch AI",
-      "category": "news",
-      "published": "2026-12-03T16:40:08+00:00",
-      "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nv",
       "is_policy": false
     },
     {
@@ -773,6 +1196,78 @@
       "is_policy": false
     },
     {
+      "title": "O-JAT: Object-centric Reasoning-Action-Observation Joint Agentic Training for Video Understanding",
+      "url": "https://huggingface.co/papers/2612.06478",
+      "source": "HF Papers",
+      "category": "papers",
+      "published": "2026-12-02T19:00:00+00:00",
+      "summary": "Existing agentic video understanding solutions lack in-depth visual grounding capability or high-speed orchestration that limit their effectiveness and efficiency. We find that object-centric analysis",
+      "is_policy": false
+    },
+    {
+      "title": "InterPlay: Bridging Physical Simulation and Flexible Video Generation",
+      "url": "https://huggingface.co/papers/2612.05419",
+      "source": "HF Papers",
+      "category": "papers",
+      "published": "2026-12-02T19:00:00+00:00",
+      "summary": "Image-to-video (I2V) models generate visually convincing videos, yet the physical interactions they produce often violate basic physics. Grounding generation in a physics simulator is a promising reme",
+      "is_policy": false
+    },
+    {
+      "title": "Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples",
+      "url": "https://huggingface.co/papers/2612.06456",
+      "source": "HF Papers",
+      "category": "papers",
+      "published": "2026-12-02T19:00:00+00:00",
+      "summary": "In claim verification, retrieval-augmented generation (RAG) reduces hallucination by supplying external context, but the retrieved evidence is combined inside the model's generation, so each fact's in",
+      "is_policy": false
+    },
+    {
+      "title": "What Transfers to Action: Linking VLM Capabilities to VLA Performance",
+      "url": "https://huggingface.co/papers/2612.05699",
+      "source": "HF Papers",
+      "category": "papers",
+      "published": "2026-12-02T19:00:00+00:00",
+      "summary": "Robotic manipulation requires generalization across diverse tasks, objects, and scenes. To develop policies that generalize across these settings, researchers have sought to leverage world priors lear",
+      "is_policy": false
+    },
+    {
+      "title": "BLIP-3D: Fully Open Recipe and Data for Unified Text-to-3D and Image-to-3D Generation",
+      "url": "https://huggingface.co/papers/2612.04855",
+      "source": "HF Papers",
+      "category": "papers",
+      "published": "2026-12-02T19:00:00+00:00",
+      "summary": "Generating 3D assets from text, images, or multiple views requires reconciling semantic understanding with geometric precision. Yet existing 3D generators largely specialize in individual input modali",
+      "is_policy": false
+    },
+    {
+      "title": "Generate, Track, Match (GTM): Zero-Shot 3D Shape Correspondence via Video Generation",
+      "url": "https://huggingface.co/papers/2612.05610",
+      "source": "HF Papers",
+      "category": "papers",
+      "published": "2026-12-02T19:00:00+00:00",
+      "summary": "Dense correspondence between non-rigid 3D shapes remains challenging under large changes in pose and geometry, irregular sampling, and topological noise. In this work, we show that the spatiotemporal ",
+      "is_policy": false
+    },
+    {
+      "title": "VideoPkg: Bringing Code-as-Action to Small Video Agents",
+      "url": "https://huggingface.co/papers/2612.06392",
+      "source": "HF Papers",
+      "category": "papers",
+      "published": "2026-12-02T19:00:00+00:00",
+      "summary": "Code-as-Action enables video agents to gather evidence and perform computations through executable Python code. Small vision-language models offer faster inference and enable deployment on memory-cons",
+      "is_policy": false
+    },
+    {
+      "title": "EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars",
+      "url": "https://huggingface.co/papers/2612.05000",
+      "source": "HF Papers",
+      "category": "papers",
+      "published": "2026-12-02T19:00:00+00:00",
+      "summary": "Although existing streaming avatar methods support continuous audio-visual generation, they still face challenges in applications such as e-commerce advertising. These applications require avatars to ",
+      "is_policy": false
+    },
+    {
       "title": "Robots Should Not Start Over",
       "url": "https://huggingface.co/papers/2612.05284",
       "source": "HF Papers",
@@ -800,141 +1295,6 @@
       "is_policy": false
     },
     {
-      "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
-      "url": "https://huggingface.co/papers/2612.04936",
-      "source": "HF Papers",
-      "category": "papers",
-      "published": "2026-12-02T19:00:00+00:00",
-      "summary": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exp",
-      "is_policy": false
-    },
-    {
-      "title": "IPE: Inverse Physics Engine for Video",
-      "url": "https://huggingface.co/papers/2612.06280",
-      "source": "HF Papers",
-      "category": "papers",
-      "published": "2026-12-02T19:00:00+00:00",
-      "summary": "We present IPE (Inverse Physics Engine), a feed-forward network that recovers pixel-aligned dense maps of motion-governing physical properties directly from real videos without fitting a simulator to ",
-      "is_policy": false
-    },
-    {
-      "title": "Diffusion-Based View Synthesis Revisited",
-      "url": "https://huggingface.co/papers/2612.06207",
-      "source": "HF Papers",
-      "category": "papers",
-      "published": "2026-12-02T19:00:00+00:00",
-      "summary": "Pretrained video diffusion models offer strong priors for novel view synthesis (NVS), yet existing adaptations either depend on explicit 3D geometry or apply invasive conditioning that alters the back",
-      "is_policy": false
-    },
-    {
-      "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
-      "url": "https://huggingface.co/papers/2612.04874",
-      "source": "HF Papers",
-      "category": "papers",
-      "published": "2026-12-02T19:00:00+00:00",
-      "summary": "Terminal agents are commonly post-trained with reinforcement learning (RL), using automated tests to reward task completion. However, agents can learn to pass these verifiers without completing the in",
-      "is_policy": false
-    },
-    {
-      "title": "NetHack+: A Configurable Environment for Long-Horizon Agent Research",
-      "url": "https://huggingface.co/papers/2612.06161",
-      "source": "HF Papers",
-      "category": "papers",
-      "published": "2026-12-02T19:00:00+00:00",
-      "summary": "NetHack remains a challenging benchmark for long-horizon decision-making despite extensive research employing reinforcement learning, imitation learning, and language-model agents. A substantial diffi",
-      "is_policy": false
-    },
-    {
-      "title": "From Intervention to Skill: Evolving Small--large Language Model Collaboration",
-      "url": "https://huggingface.co/papers/2612.05100",
-      "source": "HF Papers",
-      "category": "papers",
-      "published": "2026-12-02T19:00:00+00:00",
-      "summary": "Small--large language model collaboration improves inference efficiency by assigning routine decisions to a smaller model and invoking a stronger model when additional capability is needed. Existing a",
-      "is_policy": false
-    },
-    {
-      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
-      "url": "https://huggingface.co/papers/2612.06318",
-      "source": "HF Papers",
-      "category": "papers",
-      "published": "2026-12-02T19:00:00+00:00",
-      "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably acro",
-      "is_policy": false
-    },
-    {
-      "title": "Nostos: Towards Place Permanence in Interactive World Generation",
-      "url": "https://huggingface.co/papers/2612.04759",
-      "source": "HF Papers",
-      "category": "papers",
-      "published": "2026-12-02T19:00:00+00:00",
-      "summary": "When a user explores an interactive video world and returns to an earlier viewpoint, the surrounding scene should still be there even as characters and vehicles move on. Current streaming world models",
-      "is_policy": false
-    },
-    {
-      "title": "Probabilistic Transformers for Generative Models",
-      "url": "https://huggingface.co/papers/2612.05810",
-      "source": "HF Papers",
-      "category": "papers",
-      "published": "2026-12-02T19:00:00+00:00",
-      "summary": "Transformers process information through deterministic token representations, leaving their associated uncertainty implicit. We introduce Probabilistic Transformers (ProbFormer), which explicitly repr",
-      "is_policy": false
-    },
-    {
-      "title": "Towards Training Your Language Flow Model from Scratch",
-      "url": "https://huggingface.co/papers/2612.06003",
-      "source": "HF Papers",
-      "category": "papers",
-      "published": "2026-12-02T19:00:00+00:00",
-      "summary": "We give a scalable recipe for training language flow models from scratch, geared toward the discrete nature of language and guided by an analysis of the noise level at which a token becomes decodable ",
-      "is_policy": false
-    },
-    {
-      "title": "Same Answer, Different Evidence: Visual Dependence Rewards for Test-Time Reinforcement Learning",
-      "url": "https://huggingface.co/papers/2611.40308",
-      "source": "HF Papers",
-      "category": "papers",
-      "published": "2026-12-02T19:00:00+00:00",
-      "summary": "Consensus-based test-time reinforcement learning adapts vision-language models on unlabeled test data by rewarding agreement among sampled answers. Yet responses with the same final answer can differ ",
-      "is_policy": false
-    },
-    {
-      "title": "A Ground-Truth Lab Dataset for Testing How TLS Scanners Report ML-KEM Key Exchange",
-      "url": "https://huggingface.co/papers/2612.05462",
-      "source": "HF Papers",
-      "category": "papers",
-      "published": "2026-12-02T19:00:00+00:00",
-      "summary": "Organisations migrating to post-quantum cryptography use TLS scanners to check whether their servers negotiate hybrid or post-quantum key exchange, but the scanners are rarely tested against servers w",
-      "is_policy": false
-    },
-    {
-      "title": "PunctumOmni: An Evidence-Centric Audiovisual Question Answering Dataset for Temporally Grounded Omni-MLLMs",
-      "url": "https://huggingface.co/papers/2612.05855",
-      "source": "HF Papers",
-      "category": "papers",
-      "published": "2026-12-02T19:00:00+00:00",
-      "summary": "Correct answers alone do not establish whether omni-modal large language models (omni-MLLMs) identify the audiovisual evidence supporting their predictions. We introduce PunctumOmni, a dataset constru",
-      "is_policy": false
-    },
-    {
-      "title": "Rethinking Text Simplification Evaluation as Preference Learning",
-      "url": "https://huggingface.co/papers/2612.06254",
-      "source": "HF Papers",
-      "category": "papers",
-      "published": "2026-12-02T19:00:00+00:00",
-      "summary": "Learned evaluation metrics have recently become a promising direction for Text Simplification, yet they formulate evaluation as the prediction of absolute targets, such as human quality ratings, readi",
-      "is_policy": false
-    },
-    {
-      "title": "SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning",
-      "url": "https://huggingface.co/papers/2612.06090",
-      "source": "HF Papers",
-      "category": "papers",
-      "published": "2026-12-02T19:00:00+00:00",
-      "summary": "How training data are organized shapes what a model learns. We introduce SageVLA-A2, an embodied foundation model centered on unified any-to-any autoregressive reasoning. Within one autoregressive vis",
-      "is_policy": false
-    },
-    {
       "title": "How renewables can work together for cheaper power",
       "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
       "source": "MIT Tech Review",
@@ -950,15 +1310,6 @@
       "category": "news",
       "published": "2026-12-02T13:10:00+00:00",
       "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggl",
-      "is_policy": false
-    },
-    {
-      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
-      "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
-      "source": "MIT Tech Review",
-      "category": "news",
-      "published": "2026-12-02T10:00:00+00:00",
-      "summary": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor ",
       "is_policy": false
     },
     {
@@ -1007,75 +1358,30 @@
       "is_policy": false
     },
     {
-      "title": "Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?",
-      "url": "https://huggingface.co/papers/2612.04093",
+      "title": "Probing Pretrained Image Generators for Universal Vision Tasks",
+      "url": "https://huggingface.co/papers/2612.04585",
       "source": "HF Papers",
       "category": "papers",
       "published": "2026-12-01T19:00:00+00:00",
-      "summary": "Domain-specific models often make repeated prediction errors on certain inputs -- mistakes that are hard to fix when data and technical support are limited. Can large language models (LLMs) repair the",
+      "summary": "Modern image generators are trained to follow text instructions, yet text alone struggles on vision tasks that demand exact pixel layouts and output formats. We hypothesize that such large-scale pretr",
       "is_policy": false
     },
     {
-      "title": "ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents",
-      "url": "https://huggingface.co/papers/2612.03336",
+      "title": "EventWorld: Forecasting Future Geometry from Events Alone",
+      "url": "https://huggingface.co/papers/2612.03691",
       "source": "HF Papers",
       "category": "papers",
       "published": "2026-12-01T19:00:00+00:00",
-      "summary": "Coding agents are moving from issue-level fixes to long-horizon development, but training environments with real-project complexity, clear goals, runnable workspaces, and reliable evaluation remain sc",
+      "summary": "Recent geometry world models accurately forecast future geometry from RGB videos. However, forecasting depends on scene motion, which RGB frames capture poorly under fast motion and extreme illuminati",
       "is_policy": false
     },
     {
-      "title": "Inverse VFX: Recovering Executable Effect Trees from Text and Video",
-      "url": "https://huggingface.co/papers/2612.03822",
+      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+      "url": "https://huggingface.co/papers/2612.04464",
       "source": "HF Papers",
       "category": "papers",
       "published": "2026-12-01T19:00:00+00:00",
-      "summary": "Generative models now produce convincing 3D assets and 4D dynamics, yet the real-time visual effects (VFX) used throughout games and film remain challenging. Video generators output pixels that cannot",
-      "is_policy": false
-    },
-    {
-      "title": "SleepVLM: A Rule-Grounded Vision-Language Model for Auditable Sleep Staging",
-      "url": "https://huggingface.co/papers/2603.26738",
-      "source": "HF Papers",
-      "category": "papers",
-      "published": "2026-12-01T19:00:00+00:00",
-      "summary": "Sleep staging is essential for sleep assessment and disorder diagnosis. In recent years, automatic sleep staging systems have achieved accuracy approaching that of human experts, but the black-box nat",
-      "is_policy": false
-    },
-    {
-      "title": "Variable-size Discovery and Representation of Atomic Propositions",
-      "url": "https://huggingface.co/papers/2612.04123",
-      "source": "HF Papers",
-      "category": "papers",
-      "published": "2026-12-01T19:00:00+00:00",
-      "summary": "Sentence embeddings represent meaning as a single fixed-size vector, regardless of the complexity of the input sentence. This design compresses all propositional structure into a single point, losing ",
-      "is_policy": false
-    },
-    {
-      "title": "Beyond Correspondence: Cross-View Robot State Geometric Similarity from VGGT-Ω",
-      "url": "https://huggingface.co/papers/2612.03699",
-      "source": "HF Papers",
-      "category": "papers",
-      "published": "2026-12-01T19:00:00+00:00",
-      "summary": "In robotic manipulation, task success often hinges on fine-grained geometric detail, which motivates a consistency measure that is invariant to viewpoint and imaging conditions yet sensitive to change",
-      "is_policy": false
-    },
-    {
-      "title": "SPRINT: Scalable Private Retrieval with Indexed Neighbor Trees",
-      "url": "https://huggingface.co/papers/2612.04567",
-      "source": "HF Papers",
-      "category": "papers",
-      "published": "2026-12-01T19:00:00+00:00",
-      "summary": "Vector search is a core operation in systems for recommendation and retrieval-augmented generation, but query embeddings can reveal sensitive information. Private vector search must hide not only the ",
-      "is_policy": false
-    },
-    {
-      "title": "Compiling Deterministic and Continuous Programs into Pretrained Transformer Weights",
-      "url": "https://huggingface.co/papers/2612.04520",
-      "source": "HF Papers",
-      "category": "papers",
-      "published": "2026-12-01T19:00:00+00:00",
-      "summary": "Sparse Mixture-of-Experts (MoE) language models leave hundreds of routed experts inactive on calibration prose, creating dormant parameter banks inside pretrained weights. Here we introduce Dominant-B",
+      "summary": "Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate",
       "is_policy": false
     },
     {
@@ -1103,24 +1409,6 @@
       "category": "news",
       "published": "2026-12-01T16:30:00+00:00",
       "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "is_policy": false
-    },
-    {
-      "title": "Building the next cognitive network",
-      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-      "source": "MIT Tech Review",
-      "category": "news",
-      "published": "2026-12-01T15:00:00+00:00",
-      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, ",
-      "is_policy": false
-    },
-    {
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "source": "OpenAI Blog",
-      "category": "news",
-      "published": "2026-11-30T08:00:00+00:00",
-      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
       "is_policy": false
     }
   ]
