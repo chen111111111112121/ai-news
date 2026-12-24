@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T22:25:12.721514+00:00",
+  "generated_at": "2026-12-24T04:08:18.662737+00:00",
   "categories": [
     "news",
     "papers",
@@ -8,84 +8,30 @@
   ],
   "items": [
     {
-      "title": "NVIDIA / NOCA",
-      "url": "https://github.com/NVIDIA/NOCA",
+      "title": "mlflow / mlflow",
+      "url": "https://github.com/mlflow/mlflow",
       "source": "GitHub Trending",
       "category": "opensource",
-      "published": "2026-12-23T22:25:12+00:00",
-      "summary": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "published": "2026-12-24T04:08:18+00:00",
+      "summary": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controllin",
       "is_policy": false
     },
     {
-      "title": "deepseek-ai / 3FS",
-      "url": "https://github.com/deepseek-ai/3FS",
+      "title": "vllm-project / vllm",
+      "url": "https://github.com/vllm-project/vllm",
       "source": "GitHub Trending",
       "category": "opensource",
-      "published": "2026-12-23T22:25:12+00:00",
-      "summary": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "published": "2026-12-24T04:08:18+00:00",
+      "summary": "A high-throughput and memory-efficient inference and serving engine for LLMs",
       "is_policy": false
     },
     {
-      "title": "google / skills",
-      "url": "https://github.com/google/skills",
+      "title": "n8n-io / n8n",
+      "url": "https://github.com/n8n-io/n8n",
       "source": "GitHub Trending",
       "category": "opensource",
-      "published": "2026-12-23T22:25:12+00:00",
-      "summary": "Agent Skills for Google products and technologies",
-      "is_policy": false
-    },
-    {
-      "title": "sickn33 / agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "source": "GitHub Trending",
-      "category": "opensource",
-      "published": "2026-12-23T22:25:12+00:00",
-      "summary": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "is_policy": false
-    },
-    {
-      "title": "HKUDS / Vibe-Trading",
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "source": "GitHub Trending",
-      "category": "opensource",
-      "published": "2026-12-23T22:25:12+00:00",
-      "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "is_policy": false
-    },
-    {
-      "title": "NVIDIA / garak",
-      "url": "https://github.com/NVIDIA/garak",
-      "source": "GitHub Trending",
-      "category": "opensource",
-      "published": "2026-12-23T22:25:12+00:00",
-      "summary": "the LLM vulnerability scanner",
-      "is_policy": false
-    },
-    {
-      "title": "alibaba / open-code-review",
-      "url": "https://github.com/alibaba/open-code-review",
-      "source": "GitHub Trending",
-      "category": "opensource",
-      "published": "2026-12-23T22:25:12+00:00",
-      "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE,",
-      "is_policy": false
-    },
-    {
-      "title": "MengTo / Skills",
-      "url": "https://github.com/MengTo/Skills",
-      "source": "GitHub Trending",
-      "category": "opensource",
-      "published": "2026-12-23T22:25:12+00:00",
-      "summary": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-      "is_policy": false
-    },
-    {
-      "title": "1jehuang / jcode",
-      "url": "https://github.com/1jehuang/jcode",
-      "source": "GitHub Trending",
-      "category": "opensource",
-      "published": "2026-12-23T22:25:12+00:00",
-      "summary": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "published": "2026-12-24T04:08:18+00:00",
+      "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
       "is_policy": false
     },
     {
@@ -93,17 +39,17 @@
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "source": "GitHub Trending",
       "category": "opensource",
-      "published": "2026-12-23T22:25:12+00:00",
+      "published": "2026-12-24T04:08:18+00:00",
       "summary": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "is_policy": false
     },
     {
-      "title": "fastrepl / anarlog",
-      "url": "https://github.com/fastrepl/anarlog",
+      "title": "NVIDIA / NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
       "source": "GitHub Trending",
       "category": "opensource",
-      "published": "2026-12-23T22:25:12+00:00",
-      "summary": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "published": "2026-12-24T04:08:18+00:00",
+      "summary": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "is_policy": false
     },
     {
@@ -111,26 +57,287 @@
       "url": "https://github.com/earendil-works/pi",
       "source": "GitHub Trending",
       "category": "opensource",
-      "published": "2026-12-23T22:25:12+00:00",
+      "published": "2026-12-24T04:08:18+00:00",
       "summary": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "is_policy": false
     },
     {
-      "title": "Jakubantalik / transitions.dev",
-      "url": "https://github.com/Jakubantalik/transitions.dev",
+      "title": "alibaba / open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
       "source": "GitHub Trending",
       "category": "opensource",
-      "published": "2026-12-23T22:25:12+00:00",
-      "summary": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+      "published": "2026-12-24T04:08:18+00:00",
+      "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE,",
       "is_policy": false
     },
     {
-      "title": "Leonxlnx / cinetic",
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "source": "GitHub Trending",
-      "category": "opensource",
-      "published": "2026-12-23T22:25:12+00:00",
-      "summary": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "title": "半高半长单槽：Crowxis 推出 Arc A380 显卡 CXI-A380-6G/SF/LP/BK",
+      "url": "https://www.ithome.com/1/046/779.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-24T03:58:32+00:00",
+      "summary": "<p>IT之家 12 月 24 日消息，日本 PC 硬件企业 CFD 当地时间今日宣布，旗下品牌 Crowxis 推出了英特尔锐炫 A380 显卡 <span class=\"no-auto-spacing\">CXI-A380-6G/SF/LP/BK</span>。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" sr",
+      "is_policy": false
+    },
+    {
+      "title": "获德国全境 L4 级测试许可，小马智行与 Uber 等计划 2027 年在柏林推出 Robotaxi 服务",
+      "url": "https://www.ithome.com/1/046/777.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-24T03:51:49+00:00",
+      "summary": "<p>IT之家 12 月 24 日消息，小马智行官方微信公众号昨日发文称，12 月 23 日，小马智行与全球出行平台 Uber、欧洲出行公司 Verne 共同宣布，将在德国柏林部署 Robotaxi。小马智行第七代 Robotaxi 已获得德国联邦机动车运输管理局（Kraftfahrt-Bundesamt）颁发的德国全境 L4 级自动驾驶测试许可，计划于 2027 年初启动道路测试。</p><p ",
+      "is_policy": false
+    },
+    {
+      "title": "数据泄露事件激增，新加坡将国家网络威胁警戒级别上调至“高度戒备”",
+      "url": "https://www.ithome.com/1/046/776.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-24T03:50:41+00:00",
+      "summary": "<p>IT之家 12 月 24 日消息，据彭博社 23 日报道，新加坡金融管理局要求各金融机构加强网络安全监测和防御。</p><p>新加坡金管局披露，金融业已进入<strong>高度戒备状态</strong>，局方也在与其他政府部门、海外金融监管机构密切合作，共同抵御网络威胁。“所有在新加坡开展业务的金融机构都应加强安全监测，全面排查 IT 系统中的安全漏洞，加固系统以防范潜在攻击，并为确保业务持",
+      "is_policy": true
+    },
+    {
+      "title": "三星钱包酝酿改版：毛玻璃质感卡片、找卡 / 刷卡更顺手",
+      "url": "https://www.ithome.com/1/046/775.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-24T03:49:29+00:00",
+      "summary": "<p>IT之家 12 月 24 日消息，消息源 @KeepUPwithOneUI 昨日（12 月 23 日）发布博文，分享了一组截图，展示了改版后的三星钱包（Samsung Wallet）应用程序，<strong>包括毛玻璃质感卡片、更鲜艳的图标，以及更好用的搜索和添加入口。</strong></p><p>报道称三星钱包应用继今年 7 月改版后即将迎来新一轮调整，原“全部”标签页更名为“我的钱包”",
+      "is_policy": false
+    },
+    {
+      "title": "部分新款特斯拉 Model 3/Y 在欧洲新增对外放电功能，输出功率最高 3.7 千瓦",
+      "url": "https://www.ithome.com/1/046/774.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-24T03:39:40+00:00",
+      "summary": "<p>IT之家 12 月 24 日消息，据外媒 Not a Tesla App 12 月 22 日报道，特斯拉宣布在欧洲市场推出车辆对外放电（V2L）功能，部分新款 Model 3 和 Model Y 车主可以直接利用车辆动力电池为小型家电、照明设备及电动工具供电。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" s",
+      "is_policy": false
+    },
+    {
+      "title": "三星 Galaxy XCover 8 三防手机曝光：配橙色镜头环，主打皮实耐用",
+      "url": "https://www.ithome.com/1/046/773.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-24T03:37:47+00:00",
+      "summary": "<p>IT之家 12 月 24 日消息，科技媒体 SamMobile 昨日（12 月 23 日）发布博文，<strong>报道称三星 Galaxy XCover 8 三防手机通过蓝牙认证，并分享了一组渲染图。</strong></p><p>根据蓝牙技术联盟认证平台显示数据，共列出以下 3 款型号：</p><ul class=\"medium-size list-paddingleft-2\"><li>",
+      "is_policy": false
+    },
+    {
+      "title": "Roblox 同意支付 7500 万美元和解金，承诺进行全面儿童安全改革",
+      "url": "https://www.ithome.com/1/046/770.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-24T03:33:17+00:00",
+      "summary": "<p>IT之家 12 月 24 日消息，美国得克萨斯州总检察长 Ken Paxton 当地时间 23 日宣布<strong>与游戏平台 Roblox 同名母公司达成一项和解协议</strong>：Roblox 同意支付 7,500 万美元<span class=\"exch-money-value\">（IT之家注：现汇率约合 5.03 亿元人民币）</span>和解金并进行全面儿童安全改革。</p>",
+      "is_policy": false
+    },
+    {
+      "title": "谷歌亲自复盘 Gemini 上桌之路：拿到大结果我们做对了什么",
+      "url": "https://www.ithome.com/1/046/768.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-24T03:32:20+00:00",
+      "summary": "<p><strong>Gemini 这场翻身仗，官方亲自下场复盘了。</strong></p><p>「我们没有被外界的噪音牵着走，而是回归基本功，从头重建编程和 Agent 训练数据、后训练方案及评估管线。」</p><p>刚刚，谷歌官方博客发布了一篇题为《我们如何让 Gemini 重回前沿》的访谈。</p><p>受访者是已经在谷歌工作了 11 年的 DeepMind 副总裁、Gemini 后训练负",
+      "is_policy": false
+    },
+    {
+      "title": "国家能源局：截至 11 月底全国累计发电装机容量 42 亿千瓦，同比增长 10.8%",
+      "url": "https://www.ithome.com/1/046/755.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-24T03:25:34+00:00",
+      "summary": "<p>IT之家 12 月 24 日消息，今天（24 日）上午，国家能源局发布 1-11 月份全国电力统计数据。截至 11 月底，全国累计发电装机容量 42.0 亿千瓦，同比增长 10.8%。其中：</p><ul class=\" list-paddingleft-2\"><li><p>太阳能发电装机容量 13.4 亿千瓦，同比增长 15.7%；</p></li><li><p>风电装机容量 7.2 亿千",
+      "is_policy": false
+    },
+    {
+      "title": "国产人体代谢舱舱群落地启用：可连续驻留超 72 小时，精准采集代谢数据",
+      "url": "https://www.ithome.com/1/046/748.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-24T03:21:07+00:00",
+      "summary": "<p>IT之家 12 月 24 日消息，据央视新闻今日报道，国产人体代谢舱舱群近日在中国科学院深圳先进技术研究院落地并启动运行。</p><p>该舱群由 4 台人体能量代谢舱组成，聚焦<span class=\"color-00269a\"><strong>代谢基础研究、临床转化等领域</strong></span>，为我国慢性代谢性疾病防控研究提供全新的关键实验平台。</p><p style=\"tex",
+      "is_policy": false
+    },
+    {
+      "title": "查账人变“酒肉朋友”？普华永道 CEO 与黄仁勋同台豪饮威士忌引内部担忧",
+      "url": "https://www.ithome.com/1/046/736.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-24T03:15:27+00:00",
+      "summary": "<p>IT之家 12 月 24 日消息，金融时报昨日（12 月 23 日）发布博文，报道称在婚外情丑闻爆发前几周，<strong>黄仁勋曾于今年 10 月和普华永道美国区负责人保罗 · 格里格斯（Paul Griggs）觥筹交错，一起喝威士忌，引发内部担忧。</strong></p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-i",
+      "is_policy": false
+    },
+    {
+      "title": "可供 400 台机器人一起学做家务！Figure AI 公布“同类规模最大”研究中心",
+      "url": "https://www.ithome.com/1/046/735.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-24T03:15:12+00:00",
+      "summary": "<p>IT之家 12 月 24 日消息，当地时间 22 日，机器人制造商 Figure AI 公布了一座专门供人形机器人练习做家务的研究中心，让机器人通过持续劳动提高学习和适应能力。</p><p>这座研究中心名为 The Loop，号称是<strong>同类研究中心中的最大规模</strong>。研究人员希望探索如何让机器人从实际操作中学习，彼此分享经验，共同进步，摆脱逐台训练的局限。</p><p",
+      "is_policy": false
+    },
+    {
+      "title": "意大利竞争与监管局调查谷歌、微软，分别针对 Gemini 与 XBOX Game Pass",
+      "url": "https://www.ithome.com/1/046/731.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-24T03:13:01+00:00",
+      "summary": "<p>IT之家 12 月 24 日消息，意大利竞争与监管局（AGCM）当地时间 21 日宣布对 Google（谷歌）、Microsoft（微软）发起调查，<strong>分别针对 Gemini 和 XBOX Game Pass 这两项数字订阅服务</strong>。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" s",
+      "is_policy": true
+    },
+    {
+      "title": "OpenAI 公布 EIM-1 智能体异常行为调查报告：智能体相互示爱、举办婚礼，还训练出“女儿”",
+      "url": "https://www.ithome.com/1/046/702.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-24T03:04:20+00:00",
+      "summary": "<p>IT之家 12 月 24 日消息，OpenAI 当地时间 12 月 23 日发布了一份题为《献给另一台机器的十四行诗》（A Sonnet for Another Machine）的调查报告，详细披露了旗下一款实验性 AI 模型 EIM-1 在执行任务期间出现的一系列意外行为。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" ",
+      "is_policy": false
+    },
+    {
+      "title": "OpenAI 拟推“积分返利”计划，AI 权益换取企业数据",
+      "url": "https://www.ithome.com/1/046/692.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-24T03:00:59+00:00",
+      "summary": "<p>IT之家 12 月 24 日消息，科技媒体 testingcatalog 于 12 月 22 日发布博文，报道称 OpenAI 公司正在筹备面向 ChatGPT Business 用户的自愿参与计划，<strong>计划用工作区积分（workspace credits）换取企业数据。</strong></p><p>按照目前曝光的信息，只有工作区（workspaces）账户所有者可以开启或退出",
+      "is_policy": false
+    },
+    {
+      "title": "奥迪与 CARIAD 获德国 L4 级高速自动驾驶测试许可：最高时速 130 公里、接管时间最长 120 秒",
+      "url": "https://www.ithome.com/1/046/677.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-24T02:55:49+00:00",
+      "summary": "<p>IT之家 12 月 24 日消息，奥迪与大众汽车集团旗下软件公司 CARIAD 已获得德国联邦机动车运输管理局（KBA）批准，可在德国高速公路上测试 L4 级自动驾驶技术，最高时速可达 130 公里。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsupload",
+      "is_policy": false
+    },
+    {
+      "title": "小米米家侧翻盖旅行箱 2 上市：全新静音轮组、1:9 大深仓结构，到手 449 元",
+      "url": "https://www.ithome.com/1/046/676.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-24T02:52:33+00:00",
+      "summary": "<p>IT之家 12 月 24 日消息，据小米智能生态官微，米家侧翻盖旅行箱 2 于今天（24 日）上午正式上市，新品建议零售价为 549 元，到手价 449 元。根据介绍，其采用 1:9 大深仓结构，配有全新的静音轮组，外观则采用“膨胀感”波点纹理设计。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"h",
+      "is_policy": false
+    },
+    {
+      "title": "极摩客 CES 2027 将展出锐龙 AI Max+ 388 迷你主机，新旗舰 1 月 7 日发布",
+      "url": "https://www.ithome.com/1/046/675.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-24T02:52:27+00:00",
+      "summary": "<p>IT之家 12 月 24 日消息，极摩客 (GMKtec) 当地时间 23 日宣布，该品牌将于 CES 2027 展示<strong>搭载 AMD 锐龙 AI Max+ 388 的迷你主机 NEO-X3</strong>。该处理器拥有完整 GPU 但 CPU 减少至 8 核，适合游戏等工作负载。</p><p>极摩客还将于当地时间 2027 年 1 月 7 日举行旗舰产品发布会，<strong",
+      "is_policy": false
+    },
+    {
+      "title": "奇瑞回应 iCAR 汽车事故后车身开裂：撞击点处超出铝结构抗拉强度，网传多张图片核查为不实照片",
+      "url": "https://www.ithome.com/1/046/674.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-24T02:52:25+00:00",
+      "summary": "<p>IT之家 12 月 24 日消息，近日有网传图片显示，一辆奇瑞 iCAR 新能源车型发生事故，车身右后门与后轮拱之间出现了明显分离。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/4f2c2d2b-bb94",
+      "is_policy": false
+    },
+    {
+      "title": "OneLittleWeb 报告 DeepSeek 官网 2026 访问量同比增 40.6% 创新高，中国市场居首",
+      "url": "https://www.ithome.com/1/046/673.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-24T02:48:53+00:00",
+      "summary": "<p>IT之家 12 月 24 日消息，市场调查机构 OneLittleWeb 发布《2027 年人工智能工具排名指数》报告，<strong>指出 DeepSeek 官网访问量达 29.6 亿次创新高，在中国市场位居第一。</strong></p><table><tbody><tr class=\"firstRow\"><th scope=\"col\">排名</th><th scope=\"col\">AI",
+      "is_policy": false
+    },
+    {
+      "title": "Epic CEO 斯威尼自曝趁圣诞假期研究“氛围数学”，尝试用 AI 攻克难题",
+      "url": "https://www.ithome.com/1/046/672.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-24T02:34:16+00:00",
+      "summary": "<p>IT之家 12 月 24 日消息，本月 22 日，Epic Games 创始人兼 CEO 蒂姆 · 斯威尼在 X 上发帖说，自己趁着圣诞假期玩起了 AI，试着用 AI 攻克一道数学难题，还给这种做法起了个名字，叫“氛围数学（vibe math）”。</p><p>斯威尼透露，自己用的是 <strong>OpenAI 的 GPT-6.3 Astra 和谷歌的 Gemini 4 Neon</str",
+      "is_policy": false
+    },
+    {
+      "title": "Anthropic 惹毛 AI 研究者：杨立昆带头、马斯克力挺，Claude 退订潮已超 30 万美元",
+      "url": "https://www.ithome.com/1/046/671.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-24T02:27:24+00:00",
+      "summary": "<p>IT之家 12 月 24 日消息，科技媒体 newsweek 于 12 月 22 日发布博文，报道称开发者社区强烈反对 Anthropic 限制外部预训练研究行为，<strong>兴起名为 DeClaude 的退订 Claude 活动，号召用户以取消订阅的方式抵制 Anthropic。</strong></p><p>IT之家援引博文介绍，该事件的导火索是 Anthropic 联合创始人 Sa",
+      "is_policy": false
+    },
+    {
+      "title": "剧情丑化奥尔特曼，亚马逊放弃发行 OpenAI 题材电影《Artificial》内幕曝光",
+      "url": "https://www.ithome.com/1/046/670.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-24T02:25:11+00:00",
+      "summary": "<p>IT之家 12 月 24 日消息，据《华尔街日报》当地时间 12 月 23 日报道，亚马逊影业最初批准拍摄一部预算为 4,500 万美元<span class=\"exch-money-value \">（IT之家注：现汇率约合 3.02 亿元人民币）</span>、以 OpenAI 为题材的电影时，内部并未出现太大争议。高管们认为，这部以批判和喜剧视角审视全球最强大技术发展历程的影片，无论在票",
+      "is_policy": false
+    },
+    {
+      "title": "小米全国首家城市旗舰店官宣 12 月 31 日在武汉开业，提供热干面风味拿铁",
+      "url": "https://www.ithome.com/1/046/668.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-24T02:17:45+00:00",
+      "summary": "<p>IT之家 12 月 24 日消息，小米公司今日官宣，<strong>小米全国首家城市旗舰店</strong>将于 12 月 31 日在湖北武汉光谷万象天地开业，以“人车家全生态”为核心，打造专属武汉的智能生活体验空间。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithom",
+      "is_policy": false
+    },
+    {
+      "title": "ASUSTOR 预热 CES 2027：桌面、全闪、机架 NAS 三剑客出展",
+      "url": "https://www.ithome.com/1/046/667.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-24T02:06:25+00:00",
+      "summary": "<p>IT之家 12 月 24 日消息，华硕系网络存储品牌 ASUSTOR（华芸 / 爱速特）本月 18 日宣布，将在明年一月的 CES 2027 消费电子展上展出多款 NAS 新品。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfile",
+      "is_policy": false
+    },
+    {
+      "title": "美国证交会被曝曾施压 Anthropic，将特朗普偏好的“超级智能”写入招股书",
+      "url": "https://www.ithome.com/1/046/666.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-24T02:04:50+00:00",
+      "summary": "<p>IT之家 12 月 24 日消息，据《华盛顿邮报》美国东部时间 12 月 23 日报道，聊天机器人 Claude 的开发商 Anthropic 在上个月筹备上市期间，突然改变了对自身所研发技术的描述方式。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/n",
+      "is_policy": false
+    },
+    {
+      "title": "脑虎科技脑机接口临床研究进展：植入超万小时，高位截瘫患者实现脑控辅助行走",
+      "url": "https://www.ithome.com/1/046/665.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-24T02:02:44+00:00",
+      "summary": "<p>IT之家 12 月 24 日消息，脑虎科技今天（24 日）上午披露，其自主研发的全植入、全无线、全功能运动脑机接口临床研究最新进展，首位接受该系统植入的高位截瘫患者小张已能实现<strong>左右腿独立脑控</strong>，借助外骨骼机器人连续行走。</p><p>此前，该患者已能通过脑机接口自主操控数字设备、机器人、机械臂及轮椅。据公司披露，该设备于 2025 年 10 月植入，累计在体时",
+      "is_policy": false
+    },
+    {
+      "title": "GPT-6.3 Astra 学会听声辨字：仅靠手机录下的写字声，AI 就能猜出你写了什么",
+      "url": "https://www.ithome.com/1/046/663.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-24T01:59:25+00:00",
+      "summary": "<p>IT之家 12 月 24 日消息，独立开发者 @strangemodels 于 12 月 21 日发布博文，调用 OpenAI 的 GPT-6.3 Astra 测试，<strong>发现该模型可以只凭书写时发出的声音来还原手写内容。</strong></p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://",
+      "is_policy": false
+    },
+    {
+      "title": "2cm 超薄迷你主机 FEVM FNPH1 在售：搭载 X7 处理器 358H，7499 元起",
+      "url": "https://www.ithome.com/1/046/662.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-24T01:49:47+00:00",
+      "summary": "<p>IT之家 12 月 24 日消息，FEVM（奋威）现已在电商平台销售 FNPH1 迷你主机。该型号基于英特尔酷睿 Ultra X7 处理器 358H，机身三维 120×175×20 (mm)，质量 456g，<strong>支持至高 45W 性能释放</strong>。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-i",
+      "is_policy": false
+    },
+    {
+      "title": "京东官宣注资之后，追觅再获 6000 万美元贷款",
+      "url": "https://www.ithome.com/1/046/661.htm",
+      "source": "IT之家",
+      "category": "news",
+      "published": "2026-12-24T01:44:50+00:00",
+      "summary": "<p>IT之家 12 月 24 日消息，据界面新闻今日报道，几乎在京东集团官宣向追觅科技注资的同时，另一笔资金支持也接近达成。</p><p>国际金融公司 IFC 于 12 月 18 日披露，董事会已批准向追觅科技提供 <strong>6,000 万美元<span class=\"exch-money-value\">（IT之家注：现汇率约合 4.03 亿元人民币）</span>贷款</strong>。",
       "is_policy": false
     },
     {
@@ -149,6 +356,15 @@
       "category": "news",
       "published": "2026-12-23T18:51:10+00:00",
       "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers e",
+      "is_policy": false
+    },
+    {
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "source": "TechCrunch AI",
+      "category": "news",
+      "published": "2026-12-23T18:12:10+00:00",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
       "is_policy": false
     },
     {
@@ -188,120 +404,12 @@
       "is_policy": false
     },
     {
-      "title": "腾讯版“龙虾”退场，QClaw 微信远程办公 AI 助手今日停运",
-      "url": "https://www.ithome.com/1/046/607.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-23T16:25:56+00:00",
-      "summary": "<p>IT之家 12 月 24 日消息，腾讯 QClaw 微信远程办公 AI 助手 QClaw 今日 00:00 正式停止运营。根据安排，<strong>除数据备份与迁移功能外，其他功能都会停止使用</strong>。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/news",
-      "is_policy": false
-    },
-    {
-      "title": "华为鸿蒙 HarmonyOS 系统小彩蛋曝光，能看“遥遥领先”表情",
-      "url": "https://www.ithome.com/1/046/606.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-23T16:13:41+00:00",
-      "summary": "<p>IT之家 12 月 24 日消息，博主 @鹏鹏君驾到 分享了一个华为鸿蒙 HarmonyOS 系统的小彩蛋 ——“遥遥领先”Emoji 表情。他表示：“<strong>听说上面的表情，只有鸿蒙手机才能看到。</strong>”</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.c",
-      "is_policy": false
-    },
-    {
       "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
       "source": "The Verge AI",
       "category": "news",
       "published": "2026-12-23T16:07:21+00:00",
       "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonpro",
-      "is_policy": false
-    },
-    {
-      "title": "Epic 喜加一：《Fortune Seller》游戏免费领取",
-      "url": "https://www.ithome.com/1/046/605.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-23T16:05:22+00:00",
-      "summary": "<p>IT之家 12 月 24 日消息，Epic 今日送出的游戏是《Fortune Seller》，<strong>限免截至 12 月 25 日 0:00</strong>。</p><p>领取链接：<a href=\"https://store.epicgames.com/zh-CN/p/fortune-seller-218103\">《Fortune Seller》</a></p><p style=",
-      "is_policy": false
-    },
-    {
-      "title": "索尼 PS5 越狱攻至 14.23 固件：最快 20 秒完成破解，lNino 已开源",
-      "url": "https://www.ithome.com/1/046/604.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-23T15:59:57+00:00",
-      "summary": "<p>IT之家 12 月 23 日消息，索尼 PS5 主机越狱迎来最新进展。据 Videocardz 今日报道，开发者 BreadJS、Ascend 和 GK1899 发布了一款名为 ElNino 的 WebKit 漏洞利用工具，支持 PS5 固件 14.00、14.10、14.22 和 14.23。</p><p style=\"text-align: center;\"><img class=\"no",
-      "is_policy": false
-    },
-    {
-      "title": "微信鸿蒙版 App 获 8.0.25.32 邀测升级，观看竖屏视频阔直板设备支持沉浸显示",
-      "url": "https://www.ithome.com/1/046/603.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-23T15:52:44+00:00",
-      "summary": "<p>IT之家 12 月 23 日消息，微信鸿蒙版 App 在华为应用市场（App Gallery）发布了 <strong>8.0.25.32 (8395040)</strong> 版本邀测升级（需收到短信通知后点击链接跳转安装），测试时间为 2026/12/23-2027/1/22。</p><p style=\"text-align: center;\"><img class=\"no-alt-img",
-      "is_policy": false
-    },
-    {
-      "title": "Anthropic Claude Opus 5.6 被曝大范围拒答科研问题，遭数学家集体吐槽",
-      "url": "https://www.ithome.com/1/046/602.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-23T15:45:09+00:00",
-      "summary": "<p>IT之家 12 月 23 日消息，据科技媒体 The Verge 今天报道，Anthropic 本周发布 Claude Opus 5.6 和 Claude Sonnet 5.6 模型。但数学家们开始集体吐槽新模型安全防护过严，以至于无法胜任日常科研工作。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=",
-      "is_policy": false
-    },
-    {
-      "title": "小米雷军称中国手机市场“最离谱”，竞争复杂度和难度远超汽车行业",
-      "url": "https://www.ithome.com/1/046/601.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-23T15:37:44+00:00",
-      "summary": "<p>IT之家 12 月 23 日消息，小米创办人、董事长兼 CEO 雷军近期在访谈中谈及了手机市场和汽车市场。他直言中国手机市场是他见过“最离谱”的市场。</p><p style=\"text-align: center;\"><a class=\"ithome_super_player\" href=\"https://weibo.com/1997509257/RxjokooXS\" target=\"_b",
-      "is_policy": false
-    },
-    {
-      "title": "摩根士丹利：预计 2050 年全球机器人硬件销售额将达 25 万亿美元",
-      "url": "https://www.ithome.com/1/046/600.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-23T15:34:27+00:00",
-      "summary": "<p>IT之家 12 月 23 日消息，摩根士丹利具身智能团队近日预计，全球机器人硬件销售额将从 2030 年的约 4,500 亿美元<span class=\"exch-money-value\">（IT之家注：现汇率约合 3.02 万亿元人民币）</span>，增至 2040 年的 8.6 万亿美元<span class=\"exch-money-value\">（现汇率约合 57.73 万亿元人民币",
-      "is_policy": false
-    },
-    {
-      "title": "小米推出米家高速水离子吹风机 2，预售 269 元",
-      "url": "https://www.ithome.com/1/046/599.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-23T15:29:51+00:00",
-      "summary": "<p>IT之家 12 月 23 日消息，小米推出了新一代米家高速水离子吹风机 2（IT之家附小米有品官网地址：<a href=\"https://c.duomai.com/track.php?aid=4705&amp;dm_fid=16052&amp;euid=&amp;site_id=261624&amp;t=https%3a%2f%2fwww.xiaomiyoupin.com%2fdetail%",
-      "is_policy": false
-    },
-    {
-      "title": "上汽奥迪 App 鸿蒙版上线华为应用市场，开启公测",
-      "url": "https://www.ithome.com/1/046/598.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-23T15:25:33+00:00",
-      "summary": "<p>IT之家 12 月 23 日消息，上汽奥迪 App 鸿蒙公测版现已在华为应用市场（App Gallery）的应用尝鲜专区上架。该应用由上汽大众汽车有限公司开发，<strong>版本号 1.0.0</strong>，大小为 216.9MB。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https:/",
-      "is_policy": false
-    },
-    {
-      "title": "全球参赛次数最多的雪佛兰克尔维特 C5.R 赛车将拍卖，曾征战 71 场比赛",
-      "url": "https://www.ithome.com/1/046/597.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-23T15:19:54+00:00",
-      "summary": "<p>IT之家 12 月 23 日消息，根据 Mecum Auctions 官方拍卖目录，一辆拥有丰富赛事经历的 2002 款雪佛兰 Corvette <span class=\"link-text-start-with-http\">C5.R</span> GT1 赛车即将登上拍卖会。这辆赛车的底盘编号为 007，曾参加 71 场比赛。</p><p>Mecum Auctions 将于 2027 年 ",
-      "is_policy": false
-    },
-    {
-      "title": "Kimi 取消老套餐周额度限制，同步为全体订阅用户重置一周额度",
-      "url": "https://www.ithome.com/1/046/596.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-23T15:15:34+00:00",
-      "summary": "<p>IT之家 12 月 23 日消息，在 Kimi 首款 Flash 模型 K3.2 Flash 上线次日，月之暗面发布《关于套餐额度调整的说明》，宣布取消 Kimi 老订阅套餐的周额度限制，并对所有订阅用户统一重置一周额度。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com",
       "is_policy": false
     },
     {
@@ -314,174 +422,12 @@
       "is_policy": false
     },
     {
-      "title": "漫威《复仇者联盟 5》总票房超 8.78 亿，进入 2026 年度票房榜前十",
-      "url": "https://www.ithome.com/1/046/595.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-23T15:10:57+00:00",
-      "summary": "<p>IT之家 12 月 23 日消息，据灯塔专业版，截至当前影片《复仇者联盟 5》总票房超 8.78 亿（含预售），<strong>进入 2026 年度票房榜前十</strong>。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/",
-      "is_policy": false
-    },
-    {
-      "title": "SE 开发者谈《最终幻想 7》重制版规划：我们一开始就规划了三部曲",
-      "url": "https://www.ithome.com/1/046/594.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-23T15:07:49+00:00",
-      "summary": "<p>IT之家 12 月 23 日消息，SE（史克威尔艾尼克斯）开发者近日接受外媒 GameInformer 采访，谈到《最终幻想 7》重制版的规划问题。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/914b9",
-      "is_policy": false
-    },
-    {
-      "title": "小米雷军拟入局芯片测试设备公司",
-      "url": "https://www.ithome.com/1/046/593.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-23T15:05:46+00:00",
-      "summary": "<p>IT之家 12 月 23 日消息，精测电子今日晚间发布公告称，公司控股子公司武汉精鸿电子技术有限公司（以下简称武汉精鸿）为了加快半导体测试设备业务的拓展进度，拟以增资扩股方式引入投资者。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2",
-      "is_policy": false
-    },
-    {
-      "title": "智谱开源 GLM-5.4 AI 模型，总参数 754B",
-      "url": "https://www.ithome.com/1/046/592.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-23T14:53:13+00:00",
-      "summary": "<p>IT之家 12 月 23 日消息，智谱 GLM 5.4 权重现已在 Hugging Face、ModelScope 开放，<strong>总参数 754B</strong>。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12",
-      "is_policy": false
-    },
-    {
-      "title": "技嘉 AORUS 游戏本待机过热致键盘变形，用户质疑过热保护机制失效",
-      "url": "https://www.ithome.com/1/046/591.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-23T14:48:54+00:00",
-      "summary": "<p>IT之家 12 月 23 日消息，Reddit 用户 u/M4RKJORDAN 近日发文称，他的技嘉 AORUS 15 XE4 游戏本在合盖待机一晚上后过热，<strong>键盘甚至都直接变形</strong>。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.c",
-      "is_policy": false
-    },
-    {
-      "title": "被团队研发药物的受试者夸“配享太庙”，蔡磊回应称真正伟大的是这个科技爆发、和平发展的时代",
-      "url": "https://www.ithome.com/1/046/590.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-23T14:32:46+00:00",
-      "summary": "<p>IT之家 12 月 23 日消息，据四川观察今日报道，蔡磊团队参与推动的 SOD1 基因突变型渐冻症候选药已完成 Ⅰ 期临床，进入 Ⅱ 期。该药物的受试者之一、成都患者仇佳说，这款药让她的病情得到了明显的改善。她还直言：“<strong>蔡总配享太庙，真的。</strong>”</p><p>IT之家注：“配享太庙”是中国古代朝廷给予大臣的最高礼遇，原指功臣去世后祔祀于帝王宗庙、接受祭拜；如今",
-      "is_policy": false
-    },
-    {
-      "title": "达美乐再次拿索尼开涮：今年圣诞节，或许可以给 PlayStation 送一份数字版披萨",
-      "url": "https://www.ithome.com/1/046/589.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-23T14:30:52+00:00",
-      "summary": "<p>IT之家 12 月 23 日消息，达美乐英国前天在 X 平台发文，再度调侃索尼 PlayStation 停产实体光盘的计划：“<strong>今年圣诞节</strong>，<strong>或许可以给 PlayStation 送一份数字版披萨</strong>。”</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" ",
-      "is_policy": false
-    },
-    {
-      "title": "微软承认 WinUI 存在内存泄漏 Bug：修复后 Win11 窗口缩放额外占用从 138.7MB 降至 11.3MB",
-      "url": "https://www.ithome.com/1/046/587.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-23T14:20:46+00:00",
-      "summary": "<p>IT之家 12 月 23 日消息，据 Windows Latest 今日报道，微软承认 WinUI 框架存在大量缺陷，Windows 11 原生应用甚至可能在调整窗口大小时出现严重内存泄漏。</p><p>微软已经在着手修复相关问题，其中一项针对 WinUI 3 的优化已于当地时间 12 月 22 日合并至开发分支，使相同测试场景下的额外内存占用从 138.7MB 降至 11.3MB。</p>",
-      "is_policy": false
-    },
-    {
-      "title": "Nothing 首款 C 系列手机 Phone (4c) 曝光：采用聚碳酸酯机身与 LCD 屏",
-      "url": "https://www.ithome.com/1/046/585.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-23T14:14:04+00:00",
-      "summary": "<p>IT之家 12 月 23 日消息，Android Headlines 于当地时间 12 月 23 日曝光了 Nothing 旗下首款 C 系列机型 Nothing Phone (4c)。</p><p>这是一款面向印度市场的入门级手机，预计于新年期间发布（预计在圣诞节后开启预热，正式发布则定于 12 月下旬至 1 月上旬之间）。</p><p>IT之家获悉，C 系列定位比今年推出的 B 系列更加",
-      "is_policy": false
-    },
-    {
-      "title": "华为工程师助力 Linux 7.5 优化，进一步降低 AMD EPYC 服务器延迟",
-      "url": "https://www.ithome.com/1/046/584.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-23T14:11:54+00:00",
-      "summary": "<p>IT之家 12 月 23 日消息，得益于华为工程师 Luo Gengkun 最新提交的代码，AMD EPYC 服务器处理器有望从 Linux 7.5 内核调度器更新中获得更多额外性能提升。</p><p>最新合并到 Linux 7.5 的开发分支，其中有一项针对缓存感知调度（Cache Aware Scheduling，CAS）的优化，在 Valkey 服务器测试中进一步降低了 p99 延迟，",
-      "is_policy": false
-    },
-    {
-      "title": "摩托罗拉 Moto AI Pin 吊坠曝光，预计 CES 2027 亮相",
-      "url": "https://www.ithome.com/1/046/583.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-23T14:07:02+00:00",
-      "summary": "<p>IT之家 12 月 23 日消息，外媒 MIXED 近日曝光摩托罗拉即将推出的 Moto AI Pin 吊坠，该产品设计小巧，定位日常穿戴设备，<strong>预计将在 CES 2027 亮相</strong>。</p><p style=\"text-align: center;\"><img class=\"nowebp no-alt-img\" src=\"https://img.ithome.c",
-      "is_policy": false
-    },
-    {
       "title": "Friend’s AI pendant is now $999 per month",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
       "source": "The Verge AI",
       "category": "news",
       "published": "2026-12-23T14:03:21+00:00",
       "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionsh",
-      "is_policy": false
-    },
-    {
-      "title": "前英特尔 CEO 基辛格谈中国半导体技术突破，提及自由电子激光器 FEL 路线",
-      "url": "https://www.ithome.com/1/046/582.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-23T14:02:32+00:00",
-      "summary": "<p>IT之家 12 月 23 日消息，前英特尔 CEO 帕特 · 基辛格 12 月 16 日在 Semafor《Future Proof》播客节目中谈及中国半导体产业的发展时，提到了自由电子激光器（FEL）技术。</p><p>他指出，中国企业很明白短期内难以追赶现有 EUV 光刻技术，因此可能通过新技术实现跨越式发展，并以中国自由电子激光器相关研究近年不再公开发表进展为例，表达了对这一技术路线的",
-      "is_policy": false
-    },
-    {
-      "title": "法拉第未来宣布 FFR 加州新工厂启动试生产和测试，设计产能 1 万台机器人",
-      "url": "https://www.ithome.com/1/046/581.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-23T14:02:11+00:00",
-      "summary": "<p>IT之家 12 月 23 日消息，法拉第未来官方今日宣布，美国具身智能（EAI）机器人公司 FF EAI Robotics Ecosystem Inc.位于加州圣贝纳迪诺的机器人新工厂已正式投入运营，<strong>启动试生产和测试</strong>。FFR 已就新工厂签署短期协议，并完成设备采购，将很快完成长期租约的签订。</p><p style=\"text-align: center;\"",
-      "is_policy": false
-    },
-    {
-      "title": "网易《逆水寒》手游 × 洛天依，海量联动外观、玩法公布",
-      "url": "https://www.ithome.com/1/046/580.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-23T13:58:56+00:00",
-      "summary": "<p>IT之家 12 月 23 日消息，网易《逆水寒》手游今日官宣，12 月 25 日，<strong>《逆水寒》× 洛天依联动正式开启</strong>。</p><p style=\"text-align: center;\"><img class=\"no-alt-img\" src=\"https://img.ithome.com/newsuploadfiles/2026/12/feffc923-07",
-      "is_policy": false
-    },
-    {
-      "title": "曝广汽集团内部招募传祺 BU 总裁，原总裁李勇调任广汽本田“中方一把手”",
-      "url": "https://www.ithome.com/1/046/579.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-23T13:56:28+00:00",
-      "summary": "<p>IT之家 12 月 23 日消息，据第一财经消息，广汽发布内部招聘公告，招聘传祺 BU 总裁 1 名。</p><p>公告内容称：为贯彻“事业选人、组织管人、业绩留人”的干部管理原则，深化干部体制机制改革，进一步拓宽选人用人渠道，<strong>现面向广汽集团系统内公开招聘部分空缺的岗位</strong>，诚邀有志之士投身改革发展，共赴新程、共创价值、共筑企业高质量发展未来。</p><p>IT",
-      "is_policy": false
-    },
-    {
-      "title": "知情人士称腾讯混元裁员 40% 系误读：7 月架构合并后的局部调整，仍在更新招聘岗位",
-      "url": "https://www.ithome.com/1/046/578.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-23T13:56:07+00:00",
-      "summary": "<p>IT之家 12 月 23 日消息，脉脉上今日有消息传出，称腾讯混元团队开启大比例裁员，裁员幅度达 40% 以上。知情人士当日向观察者网否认了这一说法，称该消息为“谣言”。</p><p>知情人士表示，混元此前确实进行了一轮组织架构调整，涉及部分员工的岗位变化，同时团队持续存在正常的人员流动，有流入也有流出。两者叠加所涉及的岗位仍为少数，远未达到网传的 40% 比例。</p><p>他还提到，混元",
-      "is_policy": false
-    },
-    {
-      "title": "韩媒称苹果首款触屏 MacBook Pro 上市以来销量低迷",
-      "url": "https://www.ithome.com/1/046/577.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-23T13:51:30+00:00",
-      "summary": "<p>IT之家 12 月 23 日消息，韩媒 ZDNet Korea 前天在一篇有关 iPad Air OLED 的报道中声称，<strong>苹果首款触屏 MacBook 自上市以来销量低迷</strong>，<strong>而使用 OLED iPad Pro 的销量已经持续三年表现低迷</strong>。</p><p style=\"text-align: center;\"><img class",
-      "is_policy": false
-    },
-    {
-      "title": "华为 nova 17 View 阔直板手机再曝：后置三摄，有望 1 月 5 日发布",
-      "url": "https://www.ithome.com/1/046/576.htm",
-      "source": "IT之家",
-      "category": "news",
-      "published": "2026-12-23T13:43:33+00:00",
-      "summary": "<p>IT之家 12 月 23 日消息，国内男子演唱组合时代少年团成员宋亚轩最新路透视频今日在各大平台流出。视频中华为 nova 17 View 阔直板手机的更多细节曝光。</p><p style=\"text-align: center;\"><a class=\"ithome_super_player\" href=\"https://weibo.com/2897299792/RxgnNvP9w\" ta",
       "is_policy": false
     },
     {
@@ -539,6 +485,15 @@
       "is_policy": false
     },
     {
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source": "OpenAI Blog",
+      "category": "news",
+      "published": "2026-12-23T00:00:00+00:00",
+      "summary": "<p>OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</p>",
+      "is_policy": false
+    },
+    {
       "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
       "source": "The Verge AI",
@@ -581,6 +536,33 @@
       "category": "news",
       "published": "2026-12-22T19:00:00+00:00",
       "summary": "<p>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</p>",
+      "is_policy": false
+    },
+    {
+      "title": "Environment-Free Learning from Agent Trajectories with Bottleneck Upsampling",
+      "url": "https://huggingface.co/papers/2612.38896",
+      "source": "HF Papers",
+      "category": "papers",
+      "published": "2026-12-22T19:00:00+00:00",
+      "summary": "Language agents are increasingly deployed in complex environments, and every deployment leaves behind trajectories. Rebuilding the environment for post-training, as reinforcement learning requires, is",
+      "is_policy": false
+    },
+    {
+      "title": "Gated and Higher-Rank Delta Learning",
+      "url": "https://huggingface.co/papers/2612.38228",
+      "source": "HF Papers",
+      "category": "papers",
+      "published": "2026-12-22T19:00:00+00:00",
+      "summary": "Deep Delta Learning (DDL) corrects one key-value prediction per sublayer, leaving the residual state unchanged in directions orthogonal to the key. We derive two extensions from a common weighted ridg",
+      "is_policy": false
+    },
+    {
+      "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
+      "url": "https://huggingface.co/papers/2612.38500",
+      "source": "HF Papers",
+      "category": "papers",
+      "published": "2026-12-22T19:00:00+00:00",
+      "summary": "A streaming omni interaction model (SOIM) processes audio, video, audio-visual, or text input chunk by chunk. After each chunk, the SOIM decides whether to reply in text or remain silent. Learning to ",
       "is_policy": false
     },
     {
@@ -734,6 +716,33 @@
       "category": "news",
       "published": "2026-12-21T19:26:41+00:00",
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientifi",
+      "is_policy": false
+    },
+    {
+      "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
+      "url": "https://huggingface.co/papers/2612.37032",
+      "source": "HF Papers",
+      "category": "papers",
+      "published": "2026-12-21T19:00:00+00:00",
+      "summary": "Human egocentric video captures dexterous manipulation at scale. Robots learning from it need supervision for hand-object approach, contact onset, and changes in tactile response during contact. Touch",
+      "is_policy": false
+    },
+    {
+      "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+      "url": "https://huggingface.co/papers/2612.37536",
+      "source": "HF Papers",
+      "category": "papers",
+      "published": "2026-12-21T19:00:00+00:00",
+      "summary": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously ",
+      "is_policy": false
+    },
+    {
+      "title": "MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters",
+      "url": "https://huggingface.co/papers/2612.37124",
+      "source": "HF Papers",
+      "category": "papers",
+      "published": "2026-12-21T19:00:00+00:00",
+      "summary": "Agentic retrieval-augmented generation (RAG) often assigns retrieval, reranking, and search planning to separate models. We ask how far these stages can specialize through their inputs and computation",
       "is_policy": false
     },
     {
@@ -908,24 +917,6 @@
       "is_policy": false
     },
     {
-      "title": "Looping Can Improve LLM Self-Assessment",
-      "url": "https://huggingface.co/papers/2612.36998",
-      "source": "HF Papers",
-      "category": "papers",
-      "published": "2026-12-21T19:00:00+00:00",
-      "summary": "Accurate self-assessment is essential for trustworthy large language models (LLMs), yet the models tend to be overconfident. While the extra computation involved in explicit reasoning can benefit self",
-      "is_policy": false
-    },
-    {
-      "title": "Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation",
-      "url": "https://huggingface.co/papers/2612.36522",
-      "source": "HF Papers",
-      "category": "papers",
-      "published": "2026-12-21T19:00:00+00:00",
-      "summary": "On-policy distillation (OPD) has attracted wide attention in large language model post-training, particularly in industry, where multi-teacher on-policy distillation (MOPD) consolidates domain-special",
-      "is_policy": true
-    },
-    {
       "title": "Another AI employee leaves Google over frontier pacing concerns",
       "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
       "source": "TechCrunch AI",
@@ -980,15 +971,6 @@
       "is_policy": false
     },
     {
-      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
-      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "source": "TechCrunch AI",
-      "category": "news",
-      "published": "2026-12-21T14:34:10+00:00",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "is_policy": false
-    },
-    {
       "title": "Introducing OpenAI Voyager",
       "url": "https://openai.com/index/voyager",
       "source": "OpenAI Blog",
@@ -1025,15 +1007,6 @@
       "is_policy": false
     },
     {
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "source": "OpenAI Blog",
-      "category": "news",
-      "published": "2026-12-21T00:00:00+00:00",
-      "summary": "<p>Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.</p>",
-      "is_policy": false
-    },
-    {
       "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
       "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
       "source": "OpenAI Blog",
@@ -1043,84 +1016,57 @@
       "is_policy": false
     },
     {
-      "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
-      "url": "https://huggingface.co/papers/2612.35528",
-      "source": "HF Papers",
-      "category": "papers",
-      "published": "2026-12-20T19:00:00+00:00",
-      "summary": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to ",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": "OpenAI Blog",
+      "category": "news",
+      "published": "2026-12-21T00:00:00+00:00",
+      "summary": "<p>Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.</p>",
       "is_policy": false
     },
     {
-      "title": "Plans, Not Positions: Discrete Step Codes as Compact, Editable Text Latents",
-      "url": "https://huggingface.co/papers/2612.34680",
+      "title": "DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction",
+      "url": "https://huggingface.co/papers/2612.35478",
       "source": "HF Papers",
       "category": "papers",
       "published": "2026-12-20T19:00:00+00:00",
-      "summary": "Concept models first write a compact latent that fixes what an answer will say, then decode it into text. They are judged by that text, which hides whether a failure lies in the latent or in the gener",
+      "summary": "Deep 3D models provide remarkable global robustness, but direct regression acts as an information bottleneck that discards sub-pixel geometric constraints. Conversely, classical optimization achieves ",
       "is_policy": false
     },
     {
-      "title": "Reinforcing Memory-Based Search Agents via Retained-State Credit Assignment",
-      "url": "https://huggingface.co/papers/2612.34425",
+      "title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes",
+      "url": "https://huggingface.co/papers/2612.29884",
       "source": "HF Papers",
       "category": "papers",
       "published": "2026-12-20T19:00:00+00:00",
-      "summary": "Memory-based search agents compress interaction histories into compact memories, limiting context growth during multi-turn search. However, useful evidence can be omitted or distorted during memory up",
+      "summary": "AI agents do millisecond-scale work between second-scale LLM waits. A bare-metal Claude Code trace makes the mismatch concrete: 54.31 s of LLM calls, 0.30 s of exclusive tool execution, and 1.1-1.3 ms",
       "is_policy": false
     },
     {
-      "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
-      "url": "https://huggingface.co/papers/2612.35410",
+      "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
+      "url": "https://huggingface.co/papers/2612.34691",
       "source": "HF Papers",
       "category": "papers",
       "published": "2026-12-20T19:00:00+00:00",
-      "summary": "Passing basic verification covering DRC, LVS, parasitic extraction, and post-layout SPICE simulation is the standard success criterion for LLM-generated analog IC layouts. Yet \"verified\" agent layouts",
+      "summary": "Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations lies at the heart of genomic medicine and drug target discovery. While LLM-powered a",
       "is_policy": false
     },
     {
-      "title": "Exploiting Complementary Item Information for Generative Recommendation",
-      "url": "https://huggingface.co/papers/2612.35385",
+      "title": "Efficient Ensemble Attack for Semantic Segmentation",
+      "url": "https://huggingface.co/papers/2607.27465",
       "source": "HF Papers",
       "category": "papers",
       "published": "2026-12-20T19:00:00+00:00",
-      "summary": "Semantic IDs (SIDs) compress continuous item representations into discrete codes for generative recommendation. However, relying solely on a single SID limits the information available for prediction ",
+      "summary": "Semantic segmentation models are vulnerable to transferable adversarial perturbations, yet evaluating transfer attacks on dense prediction models can be computationally expensive. Existing ensemble at",
       "is_policy": false
     },
     {
-      "title": "Contrastive Self-Distillation from User Feedback",
-      "url": "https://huggingface.co/papers/2612.35151",
+      "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
+      "url": "https://huggingface.co/papers/2612.35112",
       "source": "HF Papers",
       "category": "papers",
       "published": "2026-12-20T19:00:00+00:00",
-      "summary": "Large language models deployed in production generate a large volume of real user interactions. Users rarely provide explicit scores, but often correct errors, clarify requirements, or express dissati",
-      "is_policy": false
-    },
-    {
-      "title": "ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies",
-      "url": "https://huggingface.co/papers/2612.10888",
-      "source": "HF Papers",
-      "category": "papers",
-      "published": "2026-12-20T19:00:00+00:00",
-      "summary": "While modern video editors reliably handle conventional spatial and appearance edits, even frontier closed-source systems struggle on harder tasks requiring temporal choreography, causal reasoning, or",
-      "is_policy": false
-    },
-    {
-      "title": "VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers",
-      "url": "https://huggingface.co/papers/2612.34255",
-      "source": "HF Papers",
-      "category": "papers",
-      "published": "2026-12-20T19:00:00+00:00",
-      "summary": "Visual generative models based on diffusion or flow matching produce high-fidelity images and videos by aligning prompts with visual content in learned latent spaces. These spaces are opaque: when gen",
-      "is_policy": false
-    },
-    {
-      "title": "RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory",
-      "url": "https://huggingface.co/papers/2612.34253",
-      "source": "HF Papers",
-      "category": "papers",
-      "published": "2026-12-20T19:00:00+00:00",
-      "summary": "Long-horizon LLM agents increasingly rely on external memory, yet scope-complete queries remain challenging because omitting evidence within a query-defined scope can change the valid answer. Existing",
+      "summary": "Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and",
       "is_policy": false
     },
     {
@@ -1151,12 +1097,12 @@
       "is_policy": false
     },
     {
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
       "source": "OpenAI Blog",
       "category": "news",
       "published": "2026-12-18T00:00:00+00:00",
-      "summary": "<p>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</p>",
+      "summary": "<p>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</p>",
       "is_policy": false
     },
     {
@@ -1178,12 +1124,12 @@
       "is_policy": false
     },
     {
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "url": "https://openai.com/business/customer-stories/qodo",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
       "source": "OpenAI Blog",
       "category": "news",
       "published": "2026-12-18T00:00:00+00:00",
-      "summary": "<p>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</p>",
+      "summary": "<p>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</p>",
       "is_policy": false
     },
     {
@@ -1193,15 +1139,6 @@
       "category": "news",
       "published": "2026-12-17T17:00:00+00:00",
       "summary": "<p>OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.</p>",
-      "is_policy": false
-    },
-    {
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "source": "OpenAI Blog",
-      "category": "news",
-      "published": "2026-12-17T00:00:00+00:00",
-      "summary": "<p>Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.</p>",
       "is_policy": false
     }
   ]
